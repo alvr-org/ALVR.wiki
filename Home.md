@@ -1,3 +1,8 @@
 
-# Controller issues
-# What is FFR
+### Configuration
+
+
+### Troubleshooting
+[Controller latency](https://github.com/JackD83/ALVR/wiki/Controller-latency)
+
+
