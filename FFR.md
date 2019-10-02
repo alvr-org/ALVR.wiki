@@ -25,17 +25,20 @@ With FFR:
 - reprojects the video to the original size
 - displays the image
 
+There are two implementations of FFR by [zarik5](https://github.com/zarik5)
+- warp: Uses a radial warping of the video where the center stays the same resolution and the outer regions get "squished" to reduce resolution
+- slices: Slices the image into parts (center, left/right, top/bottom) and encodes the outer slices with lower resolution. This method produces a much sharper image.
+
 **Advantages**: Lower resolution results in faster encoding and decoding of the video which will decrease overall latency.  Same bitrate at lower resolution results in higher image quality. On slow networks, bitrate can be reduced resulting in the same quality as without ffr.
 
-**Drawbacks**: Using the project, reproject results in a slightly blurry image. Increasing the foveation strength will result in visual artifacts
+**Drawbacks**: Using the warped method results in a slightly overall blurry image. You can compensate this by setting the initial video resolution to 125%.
+Slicing will result in a noticeable border where the high res center ends.
+Increasing the foveation strength will result in visual artifacts with both methods
 
 ## Configuration
-That depends on your perception. You should try different settings going from foveationStrengthMean= 2 up to 5. You can use any fraction you like (2.25...)
+That depends on your perception. You should try different settings going from strength = 2 up to 5 for both methods.
 The higher you go, the more visual artifacts you will see at the edges of the screen.
-
-FFR adds a little blur to the image you can compensate by setting the initial video resolution to 125%. This, hopefully, wont be necessary in the future.
-
-
+For the slice method, you can also set a center offset. This moves the high res center up or down to accommodate games that have more interaction in the upper or lower part of the screen. 
 
  
 
