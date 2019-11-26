@@ -8,6 +8,7 @@
 
 ### Troubleshooting
 [Controller latency](https://github.com/JackD83/ALVR/wiki/Controller-latency)
+
 [My game is not working properly! Help](https://github.com/JackD83/ALVR/wiki/My-game-is-not-working-properly!-Help!)
 
 
