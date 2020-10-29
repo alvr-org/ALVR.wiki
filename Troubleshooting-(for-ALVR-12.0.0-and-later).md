@@ -23,7 +23,7 @@ Here are some issues you might run into when trying to run ALVR.
 This 127.0.0.1 page can't be found
 ---
 
-![This page can't be found](../images/ALVRexe-404.png)
+![This page can't be found](images/ALVRexe-404.png)
 
 A page not found error happens because a part of ALVR (its web server, which is responsible for serving the UI where you can set ALVR up and manage settings) isn't running properly.
 
@@ -68,7 +68,7 @@ If you have a compatible GPU, you're most likely seeing a different error after 
 Failed to start audio capture
 ---
 
-![Failed to start audio capture](../images/ALVR-audio-crash.png)
+![Failed to start audio capture](images/ALVR-audio-crash.png)
 
 This error can show up when connecting your headset, when SteamVR gets started. Make sure the audio device you have selected in ALVR settings isn't disabled, it should be the device you usually use for games (speakers/headphones). ALVR does not create its own audio device.
 
@@ -87,7 +87,7 @@ This issue can have multiple causes. It is likely that the issue is with the PC 
 ALVR client list is empty
 ---
 
-![Empty ALVR client list](../images/ALVRexe-no-clients.png)
+![Empty ALVR client list](images/ALVRexe-no-clients.png)
 
 Make sure ALVR is running both on the PC and on the headset. To be visible in the client list, ALVR on the headset sends broadcast packets which the PC application listens for. These can be blocked by your firewall or possibly your router, if both headset and PC are connected wirelessly, having AP isolation enabled on the router will cause this.
 
@@ -100,11 +100,11 @@ To fix this, you can try the following:
 SteamVR says "headset not detected"
 ---
 
-![SteamVR headset not detected](../images/SteamVR-headset-not-detected.png)
+![SteamVR headset not detected](images/SteamVR-headset-not-detected.png)
 
 This message means that the ALVR SteamVR driver isn't loading properly when SteamVR starts. First check that ALVR driver is registered (you can do that in the installation tab of ALVR) and that SteamVR isn't blocking it (see SteamVR settings, enable advanced settings and check `Startup / Shutdown -> Manage Add-ons`).
 
-![SteamVR add-ons](../images/SteamVR-add-ons.png)
+![SteamVR add-ons](images/SteamVR-add-ons.png)
 
 If you're still getting this message (or otherwise not getting a headset icon in the SteamVR window), a SteamVR log (vrserver.txt) will have some information on why the driver isn't loading. You can find it where you installed Steam, in `Steam\logs\vrserver.txt`.
 
@@ -121,7 +121,7 @@ If you have trouble looking through the logs, none of the tips work, or don't ap
 ALVR sees the headset, SteamVR shows headset icon
 ---
 
-![SteamVR waiting...](../images/SteamVR-waiting.png)
+![SteamVR waiting...](images/SteamVR-waiting.png)
 
 This is a situation where you have ALVR open on both headset and PC, you can see the headset in the client list and trust it. ALVR then starts SteamVR automatically when you try connecting and SteamVR shows an icon for the headset (and controllers).
 
