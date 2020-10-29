@@ -2,8 +2,6 @@
 ### Configuration
 [FFR](https://github.com/JackD83/ALVR/wiki/FFR)
 
-[Room Setup](https://github.com/JackD83/ALVR/wiki/Room-Setup)
-
 [ALVR client and server on separate networks](https://github.com/JackD83/ALVR/wiki/ALVR-client-and-server-on-separate-networks)
 
 ### Troubleshooting
