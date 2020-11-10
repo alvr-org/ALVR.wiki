@@ -1,5 +1,7 @@
 ALVR version Experimental v7 or newer is recommended for this configuration.
 
+This configuration is **NOT** supported in ALVR v12. The latest release to still support this is v11.
+
 To run ALVR client and ALVR server on separate networks (broadcast domains) the following things must be done: 
 1. UDP ports 9943 and 9944 of ALVR server must be accessible from Oculus Quest device (i.e. firewall openings must be made to allow Oculus Quest to connect to ALVR server UDP ports 9943 and 9944). 
 1. Oculus Quest must be connected to computer and command-line `adb shell am startservice -n "com.polygraphene.alvr/.ChangeSettings" --es "targetServers" "10.10.10.10"` must be run in Command Prompt to specify IP address of ALVR server (`10.10.10.10` must be substituted with IP address of ALVR server; the long line is a single command-line).
