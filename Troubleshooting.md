@@ -1,4 +1,4 @@
-Troubleshooting
+Troubleshooting (for ALVR 13.1.0 and later)
 ===
 
 First off, please make sure to carefully read [installation instructions](https://github.com/alvr-org/ALVR#install).
