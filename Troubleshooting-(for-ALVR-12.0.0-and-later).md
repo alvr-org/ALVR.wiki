@@ -1,7 +1,7 @@
 Troubleshooting
 ===
 
-First off, please make sure to carefully read [installation instructions](https://github.com/JackD83/ALVR#install).
+First off, please make sure to carefully read [installation instructions](https://github.com/alvr-org/ALVR#install).
 
 
 Having trouble getting ALVR to work?
@@ -18,46 +18,26 @@ If you need more help, come to our [Discord](https://discord.gg/KbKk3UM) and ask
 Trouble starting ALVR
 ===
 
-Here are some issues you might run into when trying to run ALVR.
-
-This 127.0.0.1 page can't be found
----
-
-![This page can't be found](images/ALVRexe-404.png)
-
-A page not found error happens because a part of ALVR (its web server, which is responsible for serving the UI where you can set ALVR up and manage settings) isn't running properly.
-
-Try the following:
-
- 1. Open Windows Task Manager, see if a process named `alvr_web_server.exe` is running and if yes, end it
- 1. If you ended a process, open ALVR.exe again
- 1. If you still get the error, close all ALVR windows, make sure `alvr_web_server.exe` isn't running, then run `alvr_web_server.exe` yourself. You should get an empty cmd window. Then open http://127.0.0.1:8082 in your usual web browser.
-
-Running ALVR.exe does nothing
----
-
-ALVR.exe needs Chrome, Chromium or Edge to be installed in order to work. If you're using Windows 10, make sure your Windows is up to date. Windows 10 version 1803 should have Edge preinstalled. Otherwise you will need to install either Chrome or Chromium yourself.
-
-Still get no window when you run `ALVR.exe`? As a workaround, you can run `alvr_web_server.exe` and then go to http://127.0.0.1:8082 - you can then set ALVR up using your usual web browser.
+`ALVR Launcher.exe` needs Chrome, Chromium or Edge to be installed in order to work. If you're using Windows 10, make sure your Windows is up to date. Windows 10 version 1803 should have Edge preinstalled. Otherwise you will need to install either Chrome or Chromium yourself.
 
 ALVR starts fine, but...
 ===
 
-This section has some advice for when ALVR shows an error (or sometimes warning) pop-up. This could be either a yellow pop-up in the setup window (`ALVR.exe`) or a separate pop-up when you connect with a headset.
+This section has some advice for when ALVR shows an error (or sometimes warning) pop-up. This could be either a yellow pop-up in the setup window (`ALVR Launcher.exe`) or a separate pop-up when you connect with a headset.
 
 [WARN] clientFoundInvalid
 ---
 
-If you get a warning pop-up inside the `ALVR.exe` window saying `clientFoundInvalid`, make sure the version of ALVR you installed on your headset is compatible with the version you're trying to run on your PC.
+If you get a warning pop-up inside the `ALVR Launcher.exe` window saying `clientFoundInvalid`, make sure the version of ALVR you installed on your headset is compatible with the version you're trying to run on your PC.
 
-The latest release can be found [here](https://github.com/JackD83/ALVR/releases/latest) and contains both the `alvr_client.apk` file for your headset and the `alvr_server_windows.zip` archive with the application for your PC.
+The latest release can be found [here](https://github.com/alvr-org/ALVR/releases/latest) and contains both the `alvr_client.apk` file for your headset and the `alvr_server_windows.zip` archive with the application for your PC.
 
 The version of ALVR available on the SideQuest store is compatible with the latest release on GitHub (the previous link). Keep in mind that the version on SideQuest might us a while to update after a new version is released on GitHub.
 
 Failed to initialize CEncoder.
 ---
 
-ALVR currently needs a recent AMD or Nvidia GPU to run, since it utilizes hardware video encoding (see [requirements](https://github.com/JackD83/ALVR#requirements)). If you get an error saying something like
+ALVR currently needs a recent AMD or Nvidia GPU to run, since it utilizes hardware video encoding (see [requirements](https://github.com/alvr-org/ALVR#requirements)). If you get an error saying something like
 ```
 Failed to initialize CEncoder. All VideoEncoder are not available. VCE: AMF Error 1. g_AMFFactory.Init(), NVENC: NvEnc NvEncoderD3D11 failed. Code=1 NvEncoder::LoadNvEncApi : NVENC library file is not found. Please ensure NV driver is installed at c:\src\alvr\alvr_server\nvencoder.cpp:70
 ```
@@ -102,7 +82,7 @@ SteamVR says "headset not detected"
 
 ![SteamVR headset not detected](images/SteamVR-headset-not-detected.png)
 
-This message means that the ALVR SteamVR driver isn't loading properly when SteamVR starts. First check that ALVR driver is registered (you can do that in the installation tab of ALVR) and that SteamVR isn't blocking it (see SteamVR settings, enable advanced settings and check `Startup / Shutdown -> Manage Add-ons`).
+This message means that the ALVR SteamVR driver isn't loading properly when SteamVR starts. Check that SteamVR isn't blocking ALVR (see SteamVR settings, enable advanced settings and check `Startup / Shutdown -> Manage Add-ons`).
 
 ![SteamVR add-ons](images/SteamVR-add-ons.png)
 
@@ -112,9 +92,9 @@ If you're still getting this message (or otherwise not getting a headset icon in
 
 `Unable to load driver alvr_server because of error VRInitError_Init_FileNotFound(103). Skipping.` - This usually means a library that ALVR needs is missing. Make sure you followed installation instructions carefully, installed the latest Visual C++ Redistributable x64 package and no files are missing where you extracted ALVR (especially in the bin\win64 directory).
 
-`Skipping duplicate external driver alvr_server` - This line means another ALVR driver is registered. Go to the installation tab in ALVR and remove other ALVR drivers (or remove everything and register ALVR driver again, if you aren't sure).
+`Skipping duplicate external driver alvr_server` - This line means another ALVR driver is registered. Go to the installation tab in ALVR and remove all drivers.
 
-`Skipping external driver X:\path\to\your\alvr_server_windows because it is not a directory` - Make sure ALVR driver is properly registered (you can try removing it and registering it again). This can also happen if you put ALVR in a OneDrive (or a similar service) directory or the path to ALVR contains characters not in UTF-8. Try putting ALVR elsewhere, preferably so that the path to ALVR contains only ASCII characters.
+`Skipping external driver X:\path\to\your\alvr_server_windows because it is not a directory` - This can happen if you put ALVR in a OneDrive (or a similar service) directory or the path to ALVR contains characters not in UTF-8. Try putting ALVR elsewhere, preferably so that the path to ALVR contains only ASCII characters.
 
 If you have trouble looking through the logs, none of the tips work, or don't apply to you, feel free to ask on our [Discord](https://discord.gg/KbKk3UM) in the #help channel (you may be asked to post the log there).
 
