@@ -5,7 +5,7 @@
 [ALVR client and server on separate networks](https://github.com/JackD83/ALVR/wiki/ALVR-client-and-server-on-separate-networks)
 
 ### Troubleshooting
-[Issues running and connecting to ALVR](https://github.com/JackD83/ALVR/wiki/Troubleshooting-(for-ALVR-12.0.0-and-later))
+[Issues running and connecting to ALVR](https://github.com/JackD83/ALVR/wiki/Troubleshooting)
 
 [Controller latency](https://github.com/JackD83/ALVR/wiki/Controller-latency)
 
