@@ -74,7 +74,6 @@ Make sure ALVR is running both on the PC and on the headset. To be visible in th
 To fix this, you can try the following:
 
  1. Ping the headset to check it's reachable from the PC - you can do this by opening CMD and typing `ping <headset IP>` without "<>" (you can find the headset's IP in the top left corner of SideQuest) - if ping fails, check that both PC and headset are connected to the same network
- 1. Check that `alvr_web_server.exe` is allowed incoming connections (UDP, port 9943) in your firewall
  1. You can also try disabling your firewall for testing, but you shouldn't leave it disabled to use ALVR
 
 SteamVR says "headset not detected"
