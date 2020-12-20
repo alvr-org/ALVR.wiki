@@ -8,7 +8,7 @@
 ## Network settings
 * [ ] My PC has a wired connection to the router/access point
 * [ ] The access point is placed in sight of my designated playspace without any obstructions
-* [ ] The access point is 5Ghz
+* [ ] I'm using the 5ghz of the access point
 * [ ] No one else is using the access point
 * [ ] I'm the only user of the 5Ghz channel of the accesspoint. No one else is using the same channel in the vicinity
 * [ ] The 5Ghz and 2.4Ghz parts of the access point have different SSIDs to prevent switching to 2.4ghz
