@@ -1,5 +1,3 @@
-# The ALVR Checklist:
-
 ## Hardware Requrements
 
 * [ ] Intel Core i5-4590/AMD FX 8350 equivalent or better
