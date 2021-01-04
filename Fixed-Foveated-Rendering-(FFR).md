@@ -1,4 +1,4 @@
-# Fixed Foveated Rendering
+# Fixed Foveated Rendering (FFR)
 ## What is it, why do I need it
 In short: The human eye can only see sharp in a very small area (the fovea). That's why we move our eyes constantly to get the feeling that our whole view is a sharp image.
 The idea of foveated rendering is, to only render the small portion of the screen where we look at at the highest resolution, and the other parts at a lower resolution. This would massively increase the performance without any noticeable visual impact.
