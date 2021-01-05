@@ -18,7 +18,7 @@ If you need more help, come to our [Discord](https://discord.gg/KbKk3UM) and ask
 Trouble starting ALVR
 ===
 
-`ALVR Launcher.exe` needs Chrome, Chromium or Edge to be installed in order to work. If you're using Windows 10, make sure your Windows is up to date. Windows 10 version 1803 should have Edge preinstalled. Otherwise you will need to install either Chrome or Chromium yourself.
+`ALVR Launcher.exe` needs Chrome, Chromium or Edge to be installed in order to work. Chrome is preferred because Edge can cause problems after updating ALVR. If you're using Windows 10, make sure your Windows is up to date. Windows 10 version 1803 should have Edge preinstalled. Otherwise you will need to install either Chrome or Chromium yourself.
 
 ALVR starts fine, but...
 ===
