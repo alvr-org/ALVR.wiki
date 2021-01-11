@@ -1,4 +1,4 @@
-Troubleshooting (for ALVR 13.1.0 and later)
+Troubleshooting (for ALVR 14.0.0 and later)
 ===
 
 First off, please make sure to carefully read [installation instructions](https://github.com/alvr-org/ALVR#install).
@@ -59,7 +59,7 @@ ALVR can't see my headset
 
 Here is some advice for issues that can come up even though you don't see any error popup from ALVR.
 
-ALVR on the headset stuck on `press "trust" to continue`
+ALVR on the headset stuck on `Searching for server...`
 ---
 
 This issue can have multiple causes. It is likely that the issue is with the PC ALVR application. See below for more specific issues.
@@ -68,6 +68,8 @@ ALVR client list is empty
 ---
 
 ![Empty ALVR client list](images/ALVRexe-no-clients.png)
+
+Check that the PC app and the headset app run on the latest version of ALVR. At the time of writing, the latest version is v14.1.0. If your version is v2.3.1 or v2.4.0-alpha5 then you downloaded ALVR from the wrong link. The correct link is https://github.com/alvr-org/ALVR.
 
 Make sure ALVR is running both on the PC and on the headset. To be visible in the client list, ALVR on the headset sends broadcast packets which the PC application listens for. These can be blocked by your firewall or possibly your router, if both headset and PC are connected wirelessly, having AP isolation enabled on the router will cause this.
 
