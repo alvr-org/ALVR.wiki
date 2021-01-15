@@ -17,4 +17,6 @@
 
 [My game is not working properly! Help](https://github.com/alvr-org/ALVR/wiki/My-game-is-not-working-properly!-Help!)
 
+### Development
 
+[Linux support](https://github.com/alvr-org/ALVR/wiki/Linux-Support-development-progress)
