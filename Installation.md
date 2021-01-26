@@ -26,7 +26,7 @@ There is also a portable version for the PC that requires more manual steps to m
 * Install SteamVR and launch it once.
 * Download `alvr_server_windows.zip` from the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest).
 * Unzip into a path that contains only ASCII characters and has edit permissions without administrator rights.
-* [Optional] Download and install the ALVR audio driver.
+* [Optional] Download and install the ALVR audio driver (coming soon).
 
 ## Prereleases
 
@@ -38,6 +38,10 @@ You can download the latest nightly/alpha release [here](https://github.com/alvr
 You can install the nightly app for your headset from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
 
 Since nightly releases can be unstable, for maximum compatibility always use matching versions for PC and headset. They are updated once a day.
+
+## Microphone streaming
+
+To use the microphone you need to install the [VB-CABLE driver](https://vb-audio.com/Cable/). Set "CABLE Output" as the default microphone. Then you can enable the microphone in the ALVR setting (making sure "CABLE input" is selected).
 
 ## Use ALVR together with third-party drivers
 
