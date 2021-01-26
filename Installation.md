@@ -1,0 +1,52 @@
+# Basic installation
+
+PC side:
+
+* Install SteamVR, **launch it once** then close it. This is to make sure it sets the environment correctly for ALVR.
+* Go to the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest). In the "Assets" section at the bottom download the ALVR Installer.
+* Run the installer. If prompted, allow the execution in the SmartScreen popup. You need to give administrator permissions to install ALVR. For best compatibility do not change the installation folder.
+* Once the installation finished, launch ALVR. You are greeted with a setup wizard. Follow the setup to set the firewall rules and presets.
+
+Headset side:
+
+* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://sidequestvr.com/setup-howto).
+* Connect your headset to Sidequest. If you have an Oculus Quest 1/2 download the ALVR app [here](https://sidequestvr.com/app/9), if you have an Oculus Go download it [here](https://sidequestvr.com/app/2658)
+
+### Usage
+
+Launch ALVR on your headset. While the headset screen is on, click `Trust` next to the client entry on the PC app to start streaming. Next time the stream will start automatically.
+
+For any problem visit the [troubleshooting page](https://github.com/alvr-org/ALVR/wiki/Troubleshooting).
+
+# Advanced installation
+
+## Portable version
+There is also a portable version for the PC that requires more manual steps to make it work.
+
+* Install SteamVR and launch it once.
+* Download `alvr_server_windows.zip` from the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest).
+* Unzip into a path that contains only ASCII characters and has edit permissions without administrator rights.
+* [Optional] Download and install the ALVR audio driver.
+
+## Prereleases
+
+If you want to get new features early or you want to help with testing you can install a prerelease version.
+
+You can download the latest beta release [here](https://github.com/alvr-org/ALVR/releases/).  
+You can download the latest nightly/alpha release [here](https://github.com/alvr-org/ALVR/releases/).
+
+You can install the nightly app for your headset from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
+
+Since nightly releases can be unstable, for maximum compatibility always use matching versions for PC and headset. They are updated once a day.
+
+## Use ALVR together with third-party drivers
+
+By default ALVR disables other SteamVR drivers before starting. Among these drivers there is [Driver4VR](https://www.driver4vr.com/) for full body tracking. ALVR disables these drivers to maximize compatibility with every PC setup. You can disable this behavior by manually registering the ALVR driver. Go to the `Installation` tab and click on `Register ALVR driver`. The next time you launch ALVR you will be able to use the other drivers concurrently.
+
+## Launch ALVR together with SteamVR
+
+You can skip the ALVR Launcher and open ALVR automatically together with SteamVR. Open ALVR, go to the `Installation` tab and click on `Register ALVR driver`.
+
+## Connect headset and PC on separate networks
+
+Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/ALVR-client-and-server-on-separate-networks).
