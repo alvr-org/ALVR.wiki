@@ -1,8 +1,9 @@
 Troubleshooting (for ALVR 14.0.0 and later)
 ===
 
-First off, please make sure to carefully read [installation instructions](https://github.com/alvr-org/ALVR#install).
+First off, please make sure to carefully read the [installation](https://github.com/alvr-org/ALVR/wiki/Installation) and [usage](https://github.com/alvr-org/ALVR/wiki/Usage) instructions.
 
+The first thing to try is to delete the file `settings.json` located in the ALVR installation folder on the PC. This resets everything to default. If it doesn't work, try reinstalling ALVR.
 
 Having trouble getting ALVR to work?
 ---
