@@ -5,6 +5,8 @@ First off, please make sure to carefully read the [installation](https://github.
 
 The first thing to try is to delete the file `settings.json` located in the ALVR installation folder on the PC. This resets everything to default. If it doesn't work, try reinstalling ALVR.
 
+Keep in mind that sometimes a restart of ALVR/SteamVR/PC/Headset will be enough to solve some problems. 
+
 Having trouble getting ALVR to work?
 ---
 
@@ -78,6 +80,9 @@ To fix this, you can try the following:
 
  1. Ping the headset to check it's reachable from the PC - you can do this by opening CMD and typing `ping <headset IP>` without "<>" (you can find the headset's IP in the top left corner of SideQuest) - if ping fails, check that both PC and headset are connected to the same network
  1. You can also try disabling your firewall for testing, but you shouldn't leave it disabled to use ALVR
+
+If pinging works but you still don't see the client on the server app, then headset and PC might be on separate subnets. To solve this you can add the client manually.  
+In the Connection tab press `Add client manually`. Fill in the fields with a name for your headset (you can use the name you want), the hostname (you can read it in the welcome screen in your headset when you open the ALVR app), the IP of the headset and then press `Add client`.
 
 SteamVR says "headset not detected"
 ---
