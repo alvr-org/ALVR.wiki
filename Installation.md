@@ -7,6 +7,8 @@ PC side:
 * Run the installer. If prompted, allow the execution in the SmartScreen popup. You need to give administrator permissions to install ALVR. For best compatibility do not change the installation folder.
 * Once the installation finished, launch ALVR. You are greeted with a setup wizard. Follow the setup to set the firewall rules and presets.
 
+**If you have problems launching ALVR, follow the guide below to use the portable version**
+
 Headset side:
 
 * Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://sidequestvr.com/setup-howto).
@@ -26,7 +28,6 @@ There is also a portable version for the PC that requires more manual steps to m
 * Install SteamVR and launch it once.
 * Download `alvr_server_windows.zip` from the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest).
 * Unzip into a path that contains only ASCII characters and has edit permissions without administrator rights.
-* [Optional] Download and install the ALVR audio driver (coming soon).
 
 ## Prereleases
 
@@ -41,7 +42,7 @@ Since nightly releases can be unstable, for maximum compatibility always use mat
 
 ## Microphone streaming
 
-To use the microphone you need to install the [VB-CABLE driver](https://vb-audio.com/Cable/). Set "CABLE Output" as the default microphone. Then you can enable the microphone in the ALVR setting (making sure "CABLE input" is selected).
+To use the microphone you need to install the [VB-CABLE driver](https://vb-audio.com/Cable/). Set "CABLE Output" as the default microphone. Then you can enable the microphone in the ALVR setting, leave "Virtual microphone input" to Default.
 
 ## Connect headset and PC on separate networks
 
