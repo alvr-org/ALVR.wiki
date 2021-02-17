@@ -4,6 +4,8 @@
 
 [Usage](https://github.com/alvr-org/ALVR/wiki/Usage)
 
+[Settings guide](https://github.com/alvr-org/ALVR/wiki/Settings-guide)
+
 ## Configuration
 
 [Setup advice](https://github.com/alvr-org/ALVR/wiki/Setup-advice)
@@ -25,5 +27,7 @@
 ## Development
 
 [Build from source](https://github.com/alvr-org/ALVR/wiki/Build-from-source)
+
+[How ALVR works](https://github.com/alvr-org/ALVR/wiki/How-ALVR-works)
 
 [Linux support](https://github.com/alvr-org/ALVR/wiki/Linux-Support-development-progress)
