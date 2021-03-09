@@ -35,4 +35,4 @@ A well established real-time upscaler is [Anime4K](https://github.com/bloc97/Ani
 
 For an upscaler that has a better PSNR there are many options but very few that can run real-time. The smallest neural net that I could find is [SubPixel-BackProjection](https://github.com/supratikbanerjee/SubPixel-BackProjection_SuperResolution). Tt gets nice results but in my testing took 3 seconds to upscale from 720p to 1080p with CUDA acceleration. Way out of the ballpark for XR2 the chip.
 
-So in conlusion, it does not seem like there is enough performance to squeeze out of the XR to do do real-time NN upscaling at such high resolutions. We will more likely get better results out of classical techniques.
+So in conclusion, it does not seem like there is enough performance to squeeze out of the XR2 to do do real-time NN upscaling at such high resolutions. We will more likely get better results out of classical techniques.
