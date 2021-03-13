@@ -13,8 +13,7 @@ We use SteamVR direct rendering mode on a fake screen, and capture the output of
 - mostly untested
 - requires a free port on the graphic card
 - TCP streaming seems not to be working
-- vrserver does not quit properly and needs to be terminated (kill -9)
-- latency is extreme (> 300ms) and video quality questionnable
+- position is stuttering
 - only supports open source drivers
 
 ### Setup
