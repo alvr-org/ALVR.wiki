@@ -1,4 +1,9 @@
 # Progress
+## 2021-03-15
+
+Xytovl's branch has been merged into the main repository. The build steps are unchanged.
+Work has started towards a new frame capturing method using a Vulkan debug layer.
+
 ## 2021-03-10
 
 An experimental branch is available at https://github.com/xytovl/ALVR/tree/linux-port-openvr with many limitations
