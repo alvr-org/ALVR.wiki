@@ -41,7 +41,7 @@ Instructions to build ALVR on Linux. Only the webserver works, there is no Steam
 cargo xtask build-server --release
 #Build the helper binaries
 meson setup tools alvr/server/cpp/tools/ --buildtype release
-meson compile -C tools
+ninja -C tools
 ```
 
 **WARNING the following lines need to be customized for your setup**
