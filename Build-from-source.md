@@ -5,43 +5,35 @@ Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 ## Requisites
 
 * [rustup](https://rustup.rs/)
+* [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
 * [LLVM](https://releases.llvm.org/download.html)
 * MSVC compiler (for example from C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))
 * Latest version of [Android Studio](https://developer.android.com/studio), SDK level 30, NDK v22
 * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
 * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
-
-## Build dependencies (optional)
-
-ALVR repository already contains prebuilt dependencies in the `/deps` folder.  
-To compile the dependencies:
-
-* Requisite: Windows 10 with WSL2 feature enabled
-* Install [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
-* On the repository root execute:
-    ```bash
-    cargo xtask install-deps
-    ```
-    The script will ask for root permissions at some point
-* Dependencies will be built into `/deps`.
+* WSL2 feature enabled
 
 ## Build server
 
 On the repository root execute:
 ```bash
+cargo xtask install-server-deps
 cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
+
+Note: If you have problems running `install-server-deps` you can ask on Discord for the prebuilt dependencies.
 
 ## Build client
 
 On the repository root execute:
 ```bash
-rustup target add aarch64-linux-android
+cargo xtask install-client-deps
 cargo xtask build-client --release
 ```
 ALVR client APKs will be built into `/build/alvr_client_*`.
 
+Note: If you have problems running `install-client-deps` you can ask on Discord for the prebuilt dependencies.
 Note: You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
 
 ## Linux experimental build
