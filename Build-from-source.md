@@ -2,38 +2,51 @@
 
 Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
-## Common requisites
+## Requisites
 
-* Install [LLVM](https://releases.llvm.org/download.html)  
-* Install [rustup](https://rustup.rs/)  
-* Download this repository
+* [rustup](https://rustup.rs/)
+* [LLVM](https://releases.llvm.org/download.html)
+* MSVC compiler (for example from C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))
+* Latest version of [Android Studio](https://developer.android.com/studio), SDK level 30, NDK v22
+* Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
+* Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
+
+## Build dependencies (optional)
+
+ALVR repository already contains prebuilt dependencies in the `/deps` folder.  
+To compile the dependencies:
+
+* Requisite: Windows 10 with WSL2 feature enabled
+* Install [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
+* On the repository root execute:
+    ```bash
+    cargo xtask install-deps
+    ```
+    The script will ask for root permissions at some point
+* Dependencies will be built into `/deps`.
 
 ## Build server
 
-* Install the MSVC compiler (for example installing C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))  
-* On the repository root execute:
-    ```bash
-    cargo xtask build-server --release
-    ```
-* ALVR server will be built into `/build/alvr_server_windows`.
+On the repository root execute:
+```bash
+cargo xtask build-server --release
+```
+ALVR server will be built into `/build/alvr_server_windows`.
 
 ## Build client
 
-* `rustup target add aarch64-linux-android`  
-* Install latest version of Android Studio, SDK level 30, NDK v22.  
-* Set the environment variable `JAVA_HOME` to `C:\Program Files\Android\Android Studio\jre`.  
-* Set the environment variable `ANDROID_SDK_ROOT` to `%LOCALAPPDATA%\Android\Sdk`.  
-* On the repository root execute:
-    ```bash
-    cargo xtask build-client --release
-    ```
-* ALVR client APKs will be built into `/build/alvr_client_*`.
+On the repository root execute:
+```bash
+rustup target add aarch64-linux-android
+cargo xtask build-client --release
+```
+ALVR client APKs will be built into `/build/alvr_client_*`.
 
-Note: After doing the above steps, you can debug the client normally by opening the Android Studio project at `alvr/client/android`.
+Note: You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
 
 ## Linux experimental build
 
-Instructions to build ALVR on Linux. Only the webserver works, there is no SteamVR integration. Tested on Ubuntu 18.04
+Instructions to build ALVR on Linux.
 
 * Install OpenSSL (`libssl-dev`), ALSA (`libasound2-dev`), GTK (`libgtk-3-dev`), libdrm (`libdrm-dev`), ffmpeg (`libavcodec-dev`, `libavdevice-dev`, `libavfilter-dev`, `libavformat-dev` and `libavutil-dev`).
 ```bash
