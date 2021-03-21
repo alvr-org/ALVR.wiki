@@ -5,7 +5,9 @@ This guide lists all settings supported by ALVR and explain what they are, how t
 The user interface divides the settings into basic and advanced settings. To enable advanced settings you have to click `Show advanced options` in the top right corner in the Settings tab. Usually you should not touch advanced settings unless you perfectly know what you are doing. Under the hood, basic settings work by modifying some advanced settings.  
 In this document, settings tagged with [Basic] describe settings that are visible in basic mode, [Advanced] describe settings that are visible only in advanced mode. Some basic settings are also visible in advanced mode.
 
-**Note: this document is updated for ALVR v15.0.0 that has not been released yet. Some settings differ from the latest stable version v14.1.1.**
+**Document updated for ALVR v15.1.0**
+
+------------------------------------------
 
 ## Video / GPU index [Advanced]
 
@@ -38,6 +40,10 @@ Algorithm used to encode the video stream to be transmitted to the headset, wher
 ## Video / Request real-time decoder priority [Advanced]
 
 Flag used by the android decoder.
+
+## Use 10-bit encoder [Advanced]
+
+Encode the video stream with 10 bit for the luma channel. This is primarily useful for reducing color banding. This flag works only for NVidia graphics cards.
 
 ## Video / Video Bitrate [Basic]
 
@@ -87,58 +93,72 @@ Gamma is a parameter to regulate the density distribution of brightness levels. 
 
 Values greater than 0 crates an embossing effect around elements on screen. This can make text easier to read. Values lower than 0 makes the image more fuzzy.
 
+--------------------------------------------------
+
 ## Audio / Stream game audio [Basic]
 
 Play sounds from the PC on the headset.
 
-## Audio / Stream game audio / Audio device [Basic]
+## Audio / Stream game audio / Select audio device [Basic]
 
 Audio device used to record the output audio to be sent to the headset. You should keep this to "Default". "Default" uses the currently default output audio device on Windows. You can change the default audio device by going in the system tray in the bottom right, click on the speaker icon then click on the audio device name.
 
-The device selected by ALVR is reported as the virtual headset speaker on SteamVR, so please set "Audio output device" to "Headset" in the SteamVR settings.
+The device selected by ALVR is reported as the virtual headset speaker on SteamVR, so for best compatibility please set "Audio output device" to "Headset" in the SteamVR settings.
 
 If your speakers don't work with ALVR, try selecting another device. If none works, install the Oculus Runtime, then select `Headphones (Oculus Virtual Audio Device)`.
 
 ## Audio / Stream game audio / Audio device [Advanced]
 
-Output audio device. It can be selected as default, by name and by index. It's preferred to use the basic setting.
+Output audio device. It can be selected as default, by name and by index. While basic settings do not allow to select microphones as the game audio device, you can do so by selecting "by name" and writing out the name of the device (it can be just a part of the full name, uppercase or lowercase does not matter).
 
 ## Audio / Stream game audio / Mute when streaming [Basic]
 
 Mute the selected audio device on the PC. Only the physical device connected to the PC is muted. The streamed audio in unaffected
 
-## Audio / Stream game audio / Configuration / Fade duration ms [Advanced]
-This is a setting used for audio clicking reduction. Clicking usually happens on packet loss. A higher value is more effective at removing clicks, at the cost of the same value as added latency.
+## Audio / Stream game audio / Configuration / Buffering [Basic]
 
-## Audio / Stream game audio / Configuration / Latency [Advanced]
+Mean queue time interval for audio samples. Increase this value if you hear audio stutters.
 
-This setting controls the audio streaming latency. The value specified or calculated does not correspond to the total latency, but only the "queuing" latency, that is the average time interval between when the audio is ready to be played and the when it is actually played. This added latency is needed to compensate for network jitter (packets are not always sent at a constant pace due to interference) that can cause packets to arrive too late and then discarded.
+Audio samples are not immediately played when they are sent from the PC to the headset. Audio samples needs to be played back with high timing accuracy to avoid audio distortions and generally the playback cannot be stopped without causing audible clicks or pops, but when streaming the source of audio the samples can arrive too early or too late. For this reason we need some amount of latency (on top of the transport latency) to keep a sample queue. This queue should be big enough so that it never runs out and it never overflows. If the queue underflows or overflows the playback will be disrupted.  
+This setting controls the mean time a sample stays in the buffering queue. Because of network jitter, the actual queue time will be in the interval `[0; 2 * buffering]`
 
-This latency can be set to `Manual` or `Automatic`. Automatic is generally preferred. In automatic mode, `expected_misses_per_hour` is the number of accepted late packets per hour. The system tries to keep this value fixed and then regulate the latency accordingly. In manual mode, the queue latency must be explicitly fixed from the start. This may be preferred if you don't want any kind of latency jitter and you already know the best latency value that doesn't cause too much late packets.
+## Audio / Stream game audio / Configuration / Batch ms [Advanced]
 
-You can read more about [EventTiming](How-ALVR-works#event-timing) and [Audio](How-ALVR-works#audio).
+Time interval used to calculate the size of the batch of audio samples to be processed on one go. Lower values reduce latency (marginally), but they can put stress to the Quest when processing audio, that could cause audio artifacts or even crashes. In the current implementation, this setting also controls the duration of fade-in/outs used for pop reduction in case of disruptions (lag, packet loss, packets out of order). A value too low can render the pop reduction algorithm less effective.
 
 ## Audio / Stream headset microphone [Basic]
 
 Enable microphone on the headset and sends the audio to the PC. You need to install [VB-CABLE Virtual Audio Device](https://vb-audio.com/Cable/) to be able to stream the microphone.
 
-## Audio / Stream headset microphone / Virtual microphone input [Basic]
+## Audio / Stream headset microphone / Select virtual microphone input [Basic]
 
-This is the output audio device used to replay the microphone input captured on the headset. If this is set the same as the audio device for game audio you will hear your voice back. When set to "Default", ALVR automatically searches for `Cable Input`. If it is not found, the default device is selected (and this is the most likely cause why you could hear your voice back).
+This is the output audio device used to replay the microphone input captured on the headset. You cannot set this the same as the game audio device. When set to `Default`, ALVR searches for `Cable Input`.
 
-What VB-cable does is capturing audio from `Cable Input` and sends it to the virtual microphone device `Cable Output`. ALVR sets this device as the virtual headset microphone is SteamVR, so please set "Audio input device" to "Headset" in the SteamVR settings
+## Audio / Stream headset microphone / Virtual microphone input [Advanced]
 
-## Audio / Stream headset microphone / Audio device [Advanced]
+Virtual microphone input device. It can be selected as default, by name and by index. It's preferred to use the basic setting.
 
-Output audio device. It can be selected as default, by name and by index. It's preferred to use the basic setting.
+## Audio / Stream headset microphone / Select virtual microphone output [Basic]
+
+This is the other end of the virtual microphone cable. If you have VB-CABLE installed, leave this to default.
+
+This setting is used only to setup SteamVR microphone device. To make this setting effective you need to leave "Audio input device" to "Headset" in the SteamVR settings.
+
+## Audio / Stream headset microphone / Virtual microphone input [Advanced]
+
+Virtual microphone input device. It can be selected as default, by name and by index. It's preferred to use the basic setting.
 
 ## Audio / Stream headset microphone / Configuration [Advanced]
 
 Analog to `Audio / Stream game audio / Configuration`.
 
+--------------------------------------------------------
+
 ## Headset / Headset emulation mode [Basic]
 
 SteamVR needs some information about the hardware connected to the PC to stream to. Using ALVR, you don't directly connect the headset to the PC, so we can choose to emulate a headset different than the real one. You can choose between `Oculus Rift S`, `HTC Vive` and `Oculus Quest 2` (via Oculus Link). Some SteamVR games don't support the Rift S or the Quest, so if you encounter any problem you should try switching to `HTC Vive`.
+
+Currently this setting has a visual bug where `Oculus Quest 2` is always selected after a restart. The actual setting is not reverted. It will be fixed after a dashboard rewrite.
 
 ## Headset / Universe ID [Advanced]
 
@@ -210,6 +230,8 @@ The tracking space is the type of anchor used to make the virtual and real world
 
 To reduce stuttering, this must be checked.
 
+------------------------------------------------
+
 ## Connection / Trust clients automatically [Advanced]
 
 If you uncheck this, clients will connect automatically without the need for trusting them. Is is a risk for security and it is off by default.
@@ -218,47 +240,40 @@ If you uncheck this, clients will connect automatically without the need for tru
 
 The IP port used to connect to the dashboard. If this is changed, the launcher will stop working.
 
-## Headset / Stream protocol [Basic]
+## Connection / Stream protocol [Basic]
 
 A network protocol is a procedure and set of rules used for communication between devices connected in a network.
 
-The stream protocol can be either UDP or TCP, each with its use-case. UDP has lower latency but it is unreliable (packet loss is more likely to happen). TCP is reliable, lost packets are automatically detected and resent. The re-sending of packets is the principal cause of higher latency. UDP is preferred for reliable networks, and TCP is preferred for networks prone to packet loss.
+You can choose between UDP, Throttled UDP and TCP socket protocols:
+* UDP has the lowest latency but works best at very low bitrates (<30 Mbps). Higher bitrates cause packet loss and stutter.
+* Throttled UDP is an experimental reimplementation of the previous socket. It works best at medium bitrates (~100 Mbps). At low bitrates it could have excessive delay and at higher bitrates is has the same problems as UDP.
+* TCP works well up at any bitrate up to 250 Mbps. It has the highest latency (but still lower than the previous ALVR versions). This is the new default.
 
-## Headset / Stream protocol / UDP / Throttling buffer [Advanced]
-
-The throttling buffer is an algorithm used to avoid packet loss caused by packet bursts. You can read more [here](How-ALVR-works#throttling-buffer). Unlike other throttling buffer implementations (like the leaky bucket) the algorithm used can automatically regulate the bitrate.
-
-## Headset / Stream protocol / UDP / Throttling buffer / Packet payload size [Advanced]
-
-This is the maximum size in bytes of a single UDP packet. To avoid defeating the purpose of the throttling buffer, this size must be chosen carefully to respect the Maximum Transmission Unit (MTU) for your current network configuration and avoid IP fragmentation.
-
-## Headset / Stream protocol / UDP / Throttling buffer / History mean lifetime [Advanced]
-
-Parameter used to regulate the strength of the effect of past events. Increase the value if the network performance is unstable.
-
-## Headset / Streaming port [Advanced]
+## Connection / Streaming port [Advanced]
 
 Port used for streaming (server to client, client to server).
 
-## Headset / Aggressive keyframe resend [Basic]
+## Connection / Aggressive keyframe resend [Basic]
 
 When checked, the encoder is allowed to resend keyframes faster with a timeout of 5ms.
 
 Usually video codecs compress the video stream by sending only what changed in the image to reduce network usage. This means that most frames actually contain incomplete information, that is completed by information retrieved by previous frames. This is why in case of packet loss the image becomes glitchy and blocky. A keyframe (as known as IDR frame) is a special packet that contains a whole video frame. No previous information is needed to reconstruct this frame. Because of this, IDR frames are really heavy and should be sent only when needed, otherwise the network will completely hog.
 
-## Headset / On connect script [Advanced]
+## Connection / On connect script [Advanced]
 
 Specify a command to be run when the server and headset connects. The environment variable `ACTION` will be set to the string `connect`.
 
-## Headset / On disconnect script [Advanced]
+## Connection / On disconnect script [Advanced]
 
 Specify a command to be run when the server and headset disconnects. The environment variable `ACTION` will be set to the string `disconnect`.
 
-## Headset / Enable FEC [Advanced]
+## Connection / Enable FEC [Advanced]
 
 FEC stands for Forward Error Correction. It is an algorithm used by the video streaming pipeline.
 
 This settings MUST NOT be set to false. Support for disabling this feature is incomplete and will likely cause a crash.
+
+-------------------------------------------
 
 ## Extra / Theme [Basic]
 
@@ -294,4 +309,4 @@ Select what kind of notification should be displayed in the bottom left corner o
 
 ## Extra / Exclude notifications without ID [Advanced]
 
-This is a legacy setting. it should be set to false for now.
+This is a legacy setting. It should be set to false for now.
