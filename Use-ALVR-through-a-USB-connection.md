@@ -10,7 +10,7 @@ ALVR Server (PC):
 
 * If your headset is detected, click "Trust." Click "Configure" and add the IP address `127.0.0.1`. Remove the other IP address.
 * If your headset is not detected, click "Add client manually" and use the IP address `127.0.0.1`. Use the hostname displayed on your headset screen.
-* Turn off client discovery in Settings > Connection.
+* Turn off client discovery in Settings > Connection. (You may need to install ALVR nightly.)
 * Switch the connection streaming protocol to TCP in Settings > Connection.
 
 SideQuest:
