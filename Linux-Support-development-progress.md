@@ -1,4 +1,18 @@
 # Progress
+## 2021-04-01
+
+A [PR](https://github.com/alvr-org/ALVR/pull/569) has been made integrating Xytovl's vulkan layer into the main ALVR tree.
+
+After you've checked the PR's branch out and [built the server](https://github.com/alvr-org/ALVR/wiki/Build-from-source#build-server), you can build and install the Vulkan layer like this:
+```
+cd alvr/server/cpp/tools/vulkan-layer
+mkdir build && cd build
+cmake ..
+make -j4
+ln -s libvulkan.so /path/to/your/SteamLibrary/steamapps/common/SteamVR/bin/linux64/libvulkan.so.1
+```
+Add this line: `source "$(cat $XDG_RUNTIME_DIR/alvr_dir.txt | rev | cut -d'/' -f3- | rev)/alvr/server/cpp/tools/vulkan-layer/layer/vrenv.sh"` **before** the last one (`exec "$@"`) to `/path/to/your/SteamLibrary/steamapps/common/SteamVR/bin/vrenv.sh`.
+
 ## 2021-03-15
 
 Xytovl's branch has been merged into the main repository. The build steps are unchanged.
