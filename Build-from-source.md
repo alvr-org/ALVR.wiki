@@ -36,10 +36,16 @@ On the repository root execute:
 cargo xtask build-android-deps
 cargo xtask build-client --release
 ```
-ALVR client APKs will be built into `/build/alvr_client_*`.
+ALVR client APKs will be built as `/build/alvr_client_*.apk`.
 
-Note: If you have problems running `build-client-deps` you can ask on Discord for the prebuilt dependencies.
 Note: You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
+
+Note: If you have problems running `build-android-deps`:
+* Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
+* Open the latest workflow run
+* Download the artifact `android-deps`
+* Create a `deps` folder on the project root
+* Unzip `android-deps.zip` inside the `deps` folder. You should have the file `deps/rust-android-gradle/runst-android-0.8.3.jar`
 
 ## Linux experimental build
 
