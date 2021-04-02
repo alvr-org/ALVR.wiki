@@ -17,12 +17,12 @@ Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
 On the repository root execute:
 ```bash
-cargo xtask install-windows-deps
+cargo xtask build-windows-deps
 cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
 
-Note: If you have problems running `install-windows-deps`:
+Note: If you have problems running `build-windows-deps`:
 * Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
 * Open the latest workflow run
 * Download the artifact `windows-deps`
@@ -33,12 +33,12 @@ Note: If you have problems running `install-windows-deps`:
 
 On the repository root execute:
 ```bash
-cargo xtask install-android-deps
+cargo xtask build-android-deps
 cargo xtask build-client --release
 ```
 ALVR client APKs will be built into `/build/alvr_client_*`.
 
-Note: If you have problems running `install-client-deps` you can ask on Discord for the prebuilt dependencies.
+Note: If you have problems running `build-client-deps` you can ask on Discord for the prebuilt dependencies.
 Note: You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
 
 ## Linux experimental build
