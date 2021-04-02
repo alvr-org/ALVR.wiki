@@ -5,30 +5,35 @@ Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 ## Requisites
 
 * [rustup](https://rustup.rs/)
-* [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
 * [LLVM](https://releases.llvm.org/download.html)
 * MSVC compiler (for example from C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))
 * Latest version of [Android Studio](https://developer.android.com/studio), SDK level 30, NDK v22
 * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
 * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
-* WSL2 feature enabled
+* For building Windows dependencies: [Ubuntu](https://www.microsoft.com/store/productId/9NBLGGH4MSV6) subsystem (you need to have WSL1 or WSL2 feature enabled)
+* For building Android dependencies: [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
 
 ## Build server
 
 On the repository root execute:
 ```bash
-cargo xtask install-server-deps
+cargo xtask install-windows-deps
 cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
 
-Note: If you have problems running `install-server-deps` you can ask on Discord for the prebuilt dependencies.
+Note: If you have problems running `install-windows-deps`:
+* Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
+* Open the latest workflow run
+* Download the artifact `windows-deps`
+* Create a `deps` folder on the project root
+* Unzip `windows-deps.zip` inside the `deps` folder. You should have the folder structure `deps/windows/ffmpeg/...`
 
 ## Build client
 
 On the repository root execute:
 ```bash
-cargo xtask install-client-deps
+cargo xtask install-android-deps
 cargo xtask build-client --release
 ```
 ALVR client APKs will be built into `/build/alvr_client_*`.
