@@ -35,7 +35,7 @@ Note: If you have problems running `build-windows-deps`:
 cargo xtask build-server --release --new-dashboard
 ```
 
-To debug cd into `alvr/dashboard` and run `npx webpack serve`.
+To debug cd into `alvr/dashboard`, run `npx webpack serve` and open `localhost:8080` in the browser. The ALVR server must be running for the dashboard to load.
 
 ## Build client
 
