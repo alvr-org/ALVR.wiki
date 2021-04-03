@@ -37,7 +37,7 @@ Install [npm](https://www.npmjs.com/get-npm).
 cargo xtask build-server --release --new-dashboard
 ```
 
-To debug cd into `alvr/dashboard`, run `npx webpack serve` and open `localhost:8080` in the browser. The ALVR server must be running for the dashboard to load.
+To debug cd into `alvr/dashboard`, run `npm start` and open `localhost:8080` in the browser. The ALVR server must be running for the dashboard to load.
 
 ## Build client
 
