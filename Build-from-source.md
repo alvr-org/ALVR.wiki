@@ -29,6 +29,14 @@ Note: If you have problems running `build-windows-deps`:
 * Create a `deps` folder on the project root
 * Unzip `windows-deps.zip` inside the `deps` folder. You should have the folder structure `deps/windows/ffmpeg/...`
 
+### New dashboard experimental build
+
+```
+cargo xtask build-server --release --new-dashboard
+```
+
+To debug cd into `alvr/dashboard` and run `npx webpack serve`.
+
 ## Build client
 
 On the repository root execute:
