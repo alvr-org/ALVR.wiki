@@ -31,6 +31,8 @@ Note: If you have problems running `build-windows-deps`:
 
 ### New dashboard experimental build
 
+Install [npm](https://www.npmjs.com/get-npm).
+
 ```
 cargo xtask build-server --release --new-dashboard
 ```
