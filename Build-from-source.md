@@ -73,7 +73,7 @@ ninja -C tools
 **WARNING the following lines need to be customized for your setup**
 ```bash
 #generate display information (EDID) for your virtual headset
-#for a Quest 1 and default rendering settings, it will be 2112x1184 72 Hz
+#for a Quest 1 and default rendering settings, it will be 2112x1184 72 Hz ( tools/edid-gen 2112 1184 72 > edid.data )
 tools/edid-gen <width> <height> <refresh rate> > edid.data
 ```
 
