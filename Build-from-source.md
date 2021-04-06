@@ -34,6 +34,7 @@ Note: If you have problems running `build-windows-deps`:
 Install [npm](https://www.npmjs.com/get-npm).
 
 ```
+cargo install wasm-pack
 cargo xtask build-server --release --new-dashboard
 ```
 
