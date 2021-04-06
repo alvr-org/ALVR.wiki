@@ -8,7 +8,7 @@ After you've checked the PR's branch out and [built the server](https://github.c
 cd alvr/server/cpp/tools/vulkan-layer
 mkdir build && cd build
 cmake ..
-make -j4
+make -j
 ```
 Add this line: `source "$(cat $XDG_RUNTIME_DIR/alvr_dir.txt | rev | cut -d'/' -f3- | rev)/alvr/server/cpp/tools/vulkan-layer/layer/vrenv.sh"` **before** the last one (`exec "$@"`) to `/path/to/your/SteamLibrary/steamapps/common/SteamVR/bin/vrenv.sh`.
 
