@@ -74,6 +74,8 @@ The following packages are required:
 - GTK (`libgtk-3-dev`)
 - ffmpeg (`libavcodec-dev`, `libavfilter-dev`, `libavformat-dev` and `libavutil-dev`) with vulkan and vaapi support
 - libunwind
+#### Nix(OS)
+For the Vulkan layer, you can use the included [`shell.nix`](https://github.com/alvr-org/ALVR/blob/64288f492b42f1812ffbaf17a03ee332ee318d92/alvr/server/cpp/tools/vulkan-layer/shell.nix) file with `nix-shell`. Building the main project is currently problematic as the `ffmpeg-full` package does not have an option to `--enable-vulkan` or `--enable-glslang` at compile-time, if you want to have a go at it anyway, here's a [`shell.nix`](https://gist.github.com/ronthecookie/7140b0693f3f050d35d99e67d1cced44).
 
 ### Build instructions
 ```bash
