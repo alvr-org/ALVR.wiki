@@ -55,11 +55,6 @@ Note: If you have problems running `build-android-deps`:
 ### Required dependencies
 IMPORTANT: The following dependencies are needed on top of the requisites listed at the top of the page.
 
-#### Gentoo
-- `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
-- `sys-libs/libunwind`
-- `dev-lang/rust >= 1.51`
-
 #### Ubuntu (20.04)
 ```
 sudo apt install build-essential pkg-config cmake libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
@@ -70,11 +65,18 @@ For the FFmpeg depencency:
 * Download and extract the artifact `ubuntu-deps`
 * Navigate to `deps/ubuntu/FFmpeg-n4.4` then `make install`
 
+Note: This FFmpeg build might work also on other Linux distributions, but if a your package manager provides FFmpeg with VAAPI + Vulkan + x264 you are encouraged to use their package.
+
+#### Gentoo
+- `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
+- `sys-libs/libunwind`
+- `dev-lang/rust >= 1.51`
+
 #### Nix(OS)
 Use the `shell.nix` in `alvr/xtask`.
 
-### Build instructions
+### Build command
+
 ```bash
 cargo xtask build-server --release
-cargo xtask build-vulkan-layer
 ```
