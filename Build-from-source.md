@@ -78,4 +78,3 @@ Use the `shell.nix` in `alvr/xtask`.
 cargo xtask build-server --release
 cargo xtask build-vulkan-layer
 ```
-You then need to install the Vulkan layer.
