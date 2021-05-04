@@ -57,26 +57,26 @@ It only works with AMD GPUs. Only Gentoo (and partially and NixOS) have been tes
 ### Required dependencies
 The following packages are required:
 #### Gentoo
-- `media-video/ffmpeg >= 4.3 [encode vulkan vaapi]`
+- `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
 - `sys-libs/libunwind`
 - `dev-lang/rust >= 1.51`
-#### Ubuntu (not verified)
-- OpenSSL (`libssl-dev`)
-- ALSA (`libasound2-dev`)
-- GTK (`libgtk-3-dev`)
-- FFmpeg libraries with vulkan and vaapi support
-- libunwind (`libunwind-dev`)
+#### Ubuntu (20.04)
+```
+sudo apt install build-essential pkg-config cmake libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
+```
+For the FFmpeg depencency:
+* Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
+* Open the latest workflow run
+* Download and extract the artifact `ubuntu-deps`
+* Navigate to `deps/ubuntu/FFmpeg-n4.4` then `make install`
 
 #### Nix(OS)
-For the Vulkan layer, you can use the included [`shell.nix`](https://github.com/alvr-org/ALVR/blob/64288f492b42f1812ffbaf17a03ee332ee318d92/alvr/server/cpp/tools/vulkan-layer/shell.nix) file with `nix-shell`. Building the main project is currently problematic as the `ffmpeg-full` package does not have an option to `--enable-vulkan` or `--enable-glslang` at compile-time, if you want to have a go at it anyway, here's a [`shell.nix`](https://gist.github.com/ronthecookie/7140b0693f3f050d35d99e67d1cced44).
+
+Use the `shell.nix` in `alvr/xtask`.
 
 ### Build instructions
 ```bash
-#Build the main project
 cargo xtask build-server --release
-#Build the vulkan capture layer
-cd alvr/server/cpp/tools/vulkan-layer
-mkdir build && cd build
-cmake ..
-make -j
+cargo xtask build-vulkan-layer
 ```
+You then need to install the Vulkan layer
