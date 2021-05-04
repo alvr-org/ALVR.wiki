@@ -52,14 +52,14 @@ Note: If you have problems running `build-android-deps`:
 
 ## Linux experimental build
 
-It only works with AMD GPUs. Only Gentoo (and partially and NixOS) have been tested, Ubuntu could work but we failed to find a PPA with FFmpeg built with all the flags we need.
-
 ### Required dependencies
-The following packages are required:
+IMPORTANT: The following dependencies are needed on top of the requisites listed at the top of the page.
+
 #### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
 - `sys-libs/libunwind`
 - `dev-lang/rust >= 1.51`
+
 #### Ubuntu (20.04)
 ```
 sudo apt install build-essential pkg-config cmake libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
@@ -71,7 +71,6 @@ For the FFmpeg depencency:
 * Navigate to `deps/ubuntu/FFmpeg-n4.4` then `make install`
 
 #### Nix(OS)
-
 Use the `shell.nix` in `alvr/xtask`.
 
 ### Build instructions
@@ -79,4 +78,4 @@ Use the `shell.nix` in `alvr/xtask`.
 cargo xtask build-server --release
 cargo xtask build-vulkan-layer
 ```
-You then need to install the Vulkan layer
+You then need to install the Vulkan layer.
