@@ -2,18 +2,11 @@
 
 Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
-## Requisites
-
-* [rustup](https://rustup.rs/)
-* [LLVM](https://releases.llvm.org/download.html)
-* MSVC compiler (for example from C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))
-* Latest version of [Android Studio](https://developer.android.com/studio), SDK level 30, NDK v22
-* Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
-* Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
-* For building Windows dependencies (optional): [Ubuntu](https://www.microsoft.com/store/productId/9NBLGGH4MSV6) subsystem (you need to have WSL1 or WSL2 feature enabled)
-* For building Android dependencies (optional): [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
-
 ## Build server
+
+* Install [rustup](https://rustup.rs/)
+* Install [LLVM](https://releases.llvm.org/download.html)
+* Install MSVC compiler (for example from C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))
 
 On the repository root execute:
 ```bash
@@ -33,6 +26,13 @@ cargo xtask build-server --release --new-dashboard
 To debug cd into `alvr/dashboard`, run `npm start` and open `localhost:8080` in the browser. The ALVR server must be running for the dashboard to load.
 
 ## Build client
+
+* Install [rustup](https://rustup.rs/)
+* Install [LLVM](https://releases.llvm.org/download.html)
+* Latest version of [Android Studio](https://developer.android.com/studio), SDK level 30, NDK v22
+* Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
+* Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
+* For building Android dependencies (optional): [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
 
 On the repository root execute:
 ```bash
