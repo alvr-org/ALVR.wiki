@@ -53,11 +53,12 @@ Note: If you have problems running `build-android-deps`:
 ## Linux experimental build
 
 ### Required dependencies
-IMPORTANT: The following dependencies are needed on top of the requisites listed at the top of the page.
+
+You need [rustup](https://rustup.rs/) and the following platform specific dependencies:
 
 #### Ubuntu (20.04)
 ```
-sudo apt install build-essential pkg-config cmake libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
+sudo apt install build-essential llvm pkg-config libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
 ```
 For the FFmpeg depencency:
 * Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
@@ -65,7 +66,7 @@ For the FFmpeg depencency:
 * Download and extract the artifact `ubuntu-deps`
 * Navigate to `deps/ubuntu/FFmpeg-n4.4` then `make install`
 
-Note: This FFmpeg build might work also on other Linux distributions, but if a your package manager provides FFmpeg with VAAPI + Vulkan + x264 you are encouraged to use their package.
+Note: This FFmpeg build might work also on other Linux distributions, but if a your package manager provides FFmpeg with VAAPI + DRM + Vulkan + x264 you are encouraged to use their package.
 
 #### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
