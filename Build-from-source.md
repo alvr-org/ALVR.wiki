@@ -81,3 +81,13 @@ Use the `shell.nix` in `alvr/xtask`.
 ```bash
 cargo xtask build-server --release
 ```
+
+### Build FFmpeg from source (Ubuntu 20.04)
+
+```
+sudo apt install build-essential pkg-config nasm libva-dev libdrm-dev libvulkan-dev libx264-dev libx265-dev
+
+# Donwload and cd into ffmpeg dir
+./configure --enable-gpl --enable-version3 --disable-static --enable-shared --enable-libx264 --enable-libx265 --enable-vulkan --enable-libdrm
+make -j$(nproc) && make install
+```
