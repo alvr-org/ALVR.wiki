@@ -63,7 +63,7 @@ ALVR requires a Chromium based browser to correctly display the dashboard. Chrom
 ## Connect headset and PC via a USB Cable
 Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-through-a-USB-connection).
 
-## Linux experimental build (PC side)
+## Linux experimental build (PC side, Ubuntu 20.04)
 
 * Install FFmpeg with VAAPI + DRM + Vulkan + x264 support. ([Build instructions for reference](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-build))
 * Install SteamVR, **launch it once** then close it.
