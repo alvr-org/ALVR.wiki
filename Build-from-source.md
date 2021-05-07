@@ -52,6 +52,13 @@ Note: If you have problems running `build-android-deps`:
 
 ## Linux experimental build
 
+### Supported setups
+
+AMD using radv is known to work, with hardware encoding
+AMD using amdvlk does not work
+NVIDIA using proprietary driver works, with software encoding
+Intel is untested
+
 ### Required dependencies
 
 You need [rustup](https://rustup.rs/) and the following platform specific dependencies:
