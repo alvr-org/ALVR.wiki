@@ -67,13 +67,6 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 ```
 sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
 ```
-For the FFmpeg depencency:
-* Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
-* Open the latest workflow run
-* Download and extract the artifact `ubuntu-deps`
-* Navigate to `deps/ubuntu/FFmpeg-n4.4` then `make install`
-
-Note: This FFmpeg build might work also on other Linux distributions, but if a your package manager provides FFmpeg with VAAPI + DRM + Vulkan + x264 you are encouraged to use their package.
 
 #### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
@@ -88,13 +81,7 @@ Use the `shell.nix` in `alvr/xtask`.
 ```bash
 cargo xtask build-server --release
 ```
-
-### Build FFmpeg from source (Ubuntu 20.04)
-
+Or, if the ffmpeg package provided by your distribution does not have vulkan support enabled (such as Ubuntu)
 ```
-sudo apt install build-essential pkg-config nasm libva-dev libdrm-dev libvulkan-dev libx264-dev libx265-dev
-
-# Donwload and cd into ffmpeg dir
-./configure --enable-gpl --enable-version3 --disable-static --enable-shared --enable-libx264 --enable-libx265 --enable-vulkan --enable-libdrm
-make -j$(nproc) && make install
+cargo xtask build-server --release --bundle-ffmpeg
 ```
