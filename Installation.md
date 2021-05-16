@@ -65,9 +65,9 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 ## Linux experimental build (PC side, Ubuntu 20.04)
 
-* Install FFmpeg with VAAPI + DRM + Vulkan + x264 support. ([Build instructions for reference](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-build))
+* Install FFmpeg with VAAPI + DRM + Vulkan + x264 support. ([Build instructions for reference](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-build), or just use this [ppa:savoury1/ffmpeg4](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg4) under Ubuntu)
 * Install SteamVR, **launch it once** then close it.
-* Download `alvr_server_linux.zip` from the [nightly releases page](https://github.com/alvr-org/ALVR-nightly/releases)
+* Download `alvr_server_ubuntu_20_04.zip` from the [nightly releases page](https://github.com/alvr-org/ALVR-nightly/releases)
 
 Some settings are required:
 * Foveated encoding: OFF
@@ -76,4 +76,6 @@ Some settings are required:
 * Microphone: OFF
 * Streaming protocol: UDP (TCP also worked for some people)
 
-A common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg. We are working on a solution.
+If you are not install right FFmpeg systemwide, a common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg. 
+
+One of the solution is find out the path where you installed the new FFmpeg, and open two terminal and run `export LD_PATH_LIBRARY=/path/to/new/FFmpeg:$LD_PATH_LIBRARY`(eg: `export LD_PATH_LIBRARY=/usr/local/lib:$LD_PATH_LIBRARY`). Then run steam and alvr in the two terminals respectively.
