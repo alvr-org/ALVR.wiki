@@ -15,6 +15,7 @@
 
 ## Software settings
 * [ ] I have the latest Windows 10 updates
+* [ ] I have a recent version of SteamVR
 
 ## Troubleshooting
 * [ ] The firewall settings where successfully applied with the setup of ALVR
