@@ -97,10 +97,10 @@ cd ~/.steam/root/ubuntu12_32
 file * | grep ELF | cut -d: -f1 | LD_LIBRARY_PATH=. xargs ldd | grep 'not found' | sort | uniq
 ```
 
-Some dependencies have to be fixed manually for example:
+Some dependencies have to be fixed manually for example instead of forcing a downgrade to libffi version 6 (which could downgrade a bunch of the system) you can do a symlink instead (requires testing):
 
 ```
-cd /lib/x86_64-linux-gnu
+cd /lib/i386-linux-gnu
 ln -s libffi.so.7 libffi.so.6 
 ```
 and
