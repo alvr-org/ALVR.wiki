@@ -85,7 +85,7 @@ Or, if the ffmpeg package provided by your distribution does not have vulkan sup
 ```
 cargo xtask build-server --release --bundle-ffmpeg
 ```
-###Troubleshooting
+### Troubleshooting
 
 Steam Native on some distro's runs this a little better. To get Steam Native on Ubuntu run it with:
 ```
