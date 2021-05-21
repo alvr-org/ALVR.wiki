@@ -65,7 +65,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 #### Ubuntu (20.04)
 ```
-sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev
+sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm
 ```
 
 #### Gentoo
@@ -84,4 +84,13 @@ cargo xtask build-server --release
 Or, if the ffmpeg package provided by your distribution does not have vulkan support enabled (such as Ubuntu)
 ```
 cargo xtask build-server --release --bundle-ffmpeg
+```
+Steam Native on some distro's runs this a little better. To get Steam Native on Ubuntu run it with:
+```
+env STEAM_RUNTIME=0 steam
+```
+Dependencies might be missing then, so run:
+```
+$ cd ~/.steam/root/ubuntu12_32
+$ file * | grep ELF | cut -d: -f1 | LD_LIBRARY_PATH=. xargs ldd | grep 'not found' | sort | uniq
 ```
