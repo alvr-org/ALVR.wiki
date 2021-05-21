@@ -93,6 +93,18 @@ env STEAM_RUNTIME=0 steam
 ```
 Dependencies might be missing then, so run:
 ```
-$ cd ~/.steam/root/ubuntu12_32
-$ file * | grep ELF | cut -d: -f1 | LD_LIBRARY_PATH=. xargs ldd | grep 'not found' | sort | uniq
+cd ~/.steam/root/ubuntu12_32
+file * | grep ELF | cut -d: -f1 | LD_LIBRARY_PATH=. xargs ldd | grep 'not found' | sort | uniq
+```
+
+Some dependencies have to be fixed manually for example:
+
+```
+cd /lib/x86_64-linux-gnu
+ln -s libffi.so.7 libffi.so.6 
+```
+and
+```
+cd /lib/x86_64-linux-gnu
+ln -s libffi.so.7 libffi.so.6 
 ```
