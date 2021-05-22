@@ -65,6 +65,8 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 ## Linux experimental build (PC side, Ubuntu 20.04)
 
+**Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-build).
+
 * Install FFmpeg with VAAPI + DRM + Vulkan + x264 support. ([Build instructions for reference](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-build), or just use this [ppa:savoury1/ffmpeg4](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg4) under Ubuntu)
 * Install SteamVR, **launch it once** then close it.
 * Download `alvr_server_ubuntu_20_04.zip` from the [nightly releases page](https://github.com/alvr-org/ALVR-nightly/releases)
