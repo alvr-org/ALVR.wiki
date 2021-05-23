@@ -14,17 +14,6 @@ cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
 
-### New dashboard experimental build
-
-Install [npm](https://www.npmjs.com/get-npm).
-
-```
-cargo install wasm-pack
-cargo xtask build-server --release --new-dashboard
-```
-
-To debug cd into `alvr/dashboard`, run `npm start` and open `localhost:8080` in the browser. The ALVR server must be running for the dashboard to load.
-
 ## Build client
 
 * Install [rustup](https://rustup.rs/)
