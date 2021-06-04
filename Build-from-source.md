@@ -54,7 +54,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 #### Ubuntu (20.04)
 ```
-sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm
+sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev
 ```
 
 #### Gentoo
