@@ -50,6 +50,10 @@ At this point, you should be ready to go. Have fun in VR!
 ### Troubleshooting
 - If you can't get your Quest to connect to ALVR, and are stuck on the "Trust" screen, try to ping your Quest's managed IP address (the one we got earlier). If it says "no route to host" or something similar, your Quest can't see your PC. Try running through the steps above to make sure you didn't miss anything. 
 
+## Tailscale
+
+An alternative to ZeroTier with practically the same setup procedure. This could have better latency, depending on your distance to the datacenter.
+https://tailscale.com/
 
 # ALVR v11 and Below
 
