@@ -65,6 +65,9 @@ sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-d
 #### Nix(OS)
 Use the `shell.nix` in `alvr/xtask`.
 
+#### Arch
+If you're on an Arch-Based distro, you can install ffmpeg-vulkan to install ffmpeg with vulkan enabled
+
 ### Build command
 
 ```bash
