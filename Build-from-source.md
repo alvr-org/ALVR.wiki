@@ -39,7 +39,9 @@ Note: If you have problems running `build-android-deps`:
 * Create a `deps` folder on the project root
 * Unzip `android-deps.zip` inside the `deps` folder. You should have the file `deps/rust-android-gradle/runst-android-0.8.3.jar`
 
-## Linux experimental build
+
+
+## Linux experimental builds
 
 ### Supported setups
 
@@ -48,27 +50,64 @@ Note: If you have problems running `build-android-deps`:
 * NVIDIA using proprietary driver works, with software encoding
 * Intel is untested
 
-### Required dependencies
+### Packaged Builds
+
+#### Fedora
+
+An RPM for ALVR can be built for Fedora (and possibly other RPM-based distros), and is preferred where possible. 
+
+1. Install dnf-utils, git, and RPMFusion
+```bash
+sudo dnf -y install dnf-utils git https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+```
+
+2. Clone the git repository:
+```bash
+git clone https://github.com/Trae32566/ALVR.git
+```
+3. Change to the repository directory:
+```bash
+cd ALVR
+```
+4. Install build dependencies (This will take >1GB space)
+```bash
+sudo yum-builddep -y packaging/rpm/alvr.spec
+```
+5. For a build of the current source, create the source directory and tar the repository:
+```bash
+mkdir -p "${HOME}/rpmbuild/SOURCES"
+tar -cvz . > "${HOME}/rpmbuild/SOURCES/$(spectool packaging/rpm/alvr.spec | grep -oP 'v\d+\.\d+\.\d+\.tar\.gz')"
+```
+6. Build the RPM:
+```bash
+rpmbuild -ba packaging/rpm/alvr.spec
+```
+
+If a build for a specific release is needed, `spectool` may be used to fetch that release from the specfile instead of using `tar` in the current working directory.
+
+### Unpackaged Builds
+
+#### Required dependencies
 
 You need [rustup](https://rustup.rs/) and the following platform specific dependencies:
 
-#### Ubuntu (20.04)
-```
-sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev
-```
+##### Arch
+If you're on an Arch-based distro, you can install ffmpeg-vulkan to install ffmpeg with vulkan enabled
 
-#### Gentoo
+##### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
 - `sys-libs/libunwind`
 - `dev-lang/rust >= 1.51`
 
-#### Nix(OS)
+##### Nix(OS)
 Use the `shell.nix` in `alvr/xtask`.
 
-#### Arch
-If you're on an Arch-based distro, you can install ffmpeg-vulkan to install ffmpeg with vulkan enabled
+##### Ubuntu (20.04)
+```
+sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev
+```
 
-### Build command
+#### Build command
 
 ```bash
 cargo xtask build-server --release
