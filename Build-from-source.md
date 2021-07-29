@@ -100,7 +100,7 @@ If you're on an Arch-based distro, you can install ffmpeg-vulkan to install ffmp
 - `dev-lang/rust >= 1.51`
 
 ##### Nix(OS)
-Use the `shell.nix` in `alvr/xtask`.
+Use the `shell.nix` in `packaging/nix`.
 
 ##### Ubuntu (20.04)
 ```
