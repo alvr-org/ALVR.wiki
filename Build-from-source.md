@@ -63,7 +63,7 @@ sudo dnf -y install dnf-utils git https://mirrors.rpmfusion.org/free/fedora/rpmf
 
 2. Clone the git repository:
 ```bash
-git clone https://github.com/Trae32566/ALVR.git
+git clone https://github.com/alvr-org/ALVR.git
 ```
 3. Change to the repository directory:
 ```bash
