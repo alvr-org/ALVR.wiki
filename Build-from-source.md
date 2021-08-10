@@ -76,7 +76,7 @@ sudo yum-builddep -y packaging/rpm/alvr.spec
 5. For a build of the current source, create the source directory and tar the repository:
 ```bash
 mkdir -p "${HOME}/rpmbuild/SOURCES"
-tar -cvz . > "${HOME}/rpmbuild/SOURCES/$(spectool packaging/rpm/alvr.spec | grep -oP 'v\d+\.\d+\.\d+\.tar\.gz')"
+tar -cvz . > "${HOME}/rpmbuild/SOURCES/$(spectool packaging/rpm/alvr.spec | grep -oP 'v\d+\.\d+\..*\.tar\.gz')"
 ```
 6. Build the RPM:
 ```bash
