@@ -93,8 +93,12 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 ##### Arch
 If you're on an Arch-based distro, you can install ffmpeg-vulkan to install ffmpeg with vulkan enabled
-```
-sudo pacman -S clang ffmpeg-vulkan curl nasm pkgconf yasm
+```bash
+sudo pacman -S clang curl nasm pkgconf yasm
+# Install ffmpeg-vulkan from the AUR
+# Use either
+paru -S ffmpeg-vulkan
+yay -S ffmpeg-vulkan
 ```
 
 ##### Gentoo
