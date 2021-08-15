@@ -107,7 +107,7 @@ Use the `shell.nix` in `packaging/nix`.
 
 ##### Ubuntu (20.04)
 ```
-sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev
+sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev libxcb-composite0-dev
 ```
 
 #### Build command
