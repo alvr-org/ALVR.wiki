@@ -15,6 +15,7 @@
 - Start with 100% res video and 30mbit- 200kb buffer settings. In this config it should be butter smooth, with almost no lag and no packet loss. If you have packet loss, it’s probably not a matter of ALVR settings but almost certainly network problems.
 - Limit your WiFi channel width to 40Mhz for better performance with ALVR
 - Firewalls and virus scanner can interfere with the network traffic. Windows defender and Sophos endpoint protection seem to work, others may not
+- Enable full duplex in your network settings, just incase it wasn't enabled already (it should be)
 
 
 Someone did a few blogpost on some of the points:
