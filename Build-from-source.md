@@ -109,9 +109,13 @@ yay -S ffmpeg-vulkan
 ##### Nix(OS)
 Use the `shell.nix` in `packaging/nix`.
 
-##### Ubuntu (20.04)
+
+##### Ubuntu/Pop!_OS (20.04)
+There's a youtube tutorial [here](https://youtu.be/OtnsWxJ1FwY)
+
+Dependencies:
 ```
-sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev libxcb-composite0-dev
+sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libspeechd-dev libxkbcommon-dev libdrm-dev
 ```
 
 #### Build command
