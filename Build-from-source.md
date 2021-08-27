@@ -99,6 +99,7 @@ sudo pacman -S clang curl nasm pkgconf yasm
 paru -S ffmpeg-vulkan
 yay -S ffmpeg-vulkan
 ```
+However, for now, vulkan-headers must be downgraded to the earliest 1.2.x version. On arch, you can install "downgrade" from the AUR
 
 ##### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
