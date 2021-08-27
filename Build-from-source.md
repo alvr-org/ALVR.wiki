@@ -92,7 +92,6 @@ If a build for a specific release is needed, `spectool` may be used to fetch tha
 You need [rustup](https://rustup.rs/) and the following platform specific dependencies:
 
 ##### Arch
-If you're on an Arch-based distro, you can install ffmpeg-vulkan to install ffmpeg with vulkan enabled
 ```bash
 sudo pacman -S clang curl nasm pkgconf yasm
 # Install ffmpeg-vulkan from the AUR
