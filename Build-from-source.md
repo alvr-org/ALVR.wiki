@@ -93,7 +93,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 ##### Arch
 ```bash
-sudo pacman -S clang curl nasm pkgconf yasm vulkan-headers
+sudo pacman -S clang curl nasm pkgconf yasm vulkan-headers libva-mesa-driver
 # Install ffmpeg-vulkan from the AUR
 # Use either
 paru -S ffmpeg-vulkan
