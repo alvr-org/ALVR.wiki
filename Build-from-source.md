@@ -133,6 +133,12 @@ Steam Native on some distro's runs this a little better. To get Steam Native on 
 ```
 env STEAM_RUNTIME=0 steam
 ```
+
+On Arch Linux, you can also get all the required libraries by downloading the `steam-native-runtime` package from the multilib repository
+```
+sudo pacman -S steam-native-runtime
+```
+
 Dependencies might be missing then, so run:
 ```
 cd ~/.steam/root/ubuntu12_32
