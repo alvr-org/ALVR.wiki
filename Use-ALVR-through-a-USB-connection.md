@@ -17,7 +17,9 @@
 
 * These steps will need to be performed every time you connect your  headset.
 * If you haven't already, connect a USB cable from your PC to your headset. USB 2.0 will work fine but 3.0 and higher is best.
-* Run these adb commands in SideQuest: `adb forward tcp:9943 tcp:9943` and `adb forward tcp:9944 tcp:9944`
+* Run these adb commands in SideQuest: 
+    * `adb forward tcp:9943 tcp:9943`
+    * `adb forward tcp:9944 tcp:9944`
 * Keep SideQuest opened until you want to close the connection.
 
 ### Alternatives to using SideQuest to forward ADB:
