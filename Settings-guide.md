@@ -256,7 +256,8 @@ In this document, settings in **Basic Settings** describe settings that are visi
 
 ### Controllers / Extra latency mode 
 
-* To reduce stuttering, this must be checked.
+* This should be left off normally
+    * This may cause the headset position to be incorrect, if enabled
 
 ***
 
