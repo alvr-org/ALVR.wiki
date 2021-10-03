@@ -33,6 +33,9 @@ The following programs serve to simplify the process of doing the above commands
    * Requires [Python 3](https://www.python.org/downloads/) and [PyWin32](https://pypi.org/project/pywin32/)
    * Requires [adb.exe](https://developer.android.com/studio/releases/platform-tools) to be in the same directory as `main.py`
 
+* [Batch Script](https://gist.github.com/AtlasTheProto/1f03c3aeac70c4af5b4f2fcd9b9273c0)
+   * Requires [adb.exe](https://developer.android.com/studio/releases/platform-tools), edit the path in line 2 to point to the directory where you extracted `platform-tools`
+
 ***
 
 Once you are finished, the headset should now establish a connection over USB.
