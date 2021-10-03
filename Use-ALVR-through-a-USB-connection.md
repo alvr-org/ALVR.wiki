@@ -31,10 +31,11 @@ The following programs serve to simplify the process of doing the above commands
 
 * [Python Script](https://canary.discord.com/channels/720612397580025886/720639083616927795/825100859305099344) (Very lightweight and simple, may require fiddling to set-up consistently)
    * Requires [Python 3](https://www.python.org/downloads/) and [PyWin32](https://pypi.org/project/pywin32/)
-   * Requires [adb.exe](https://developer.android.com/studio/releases/platform-tools) to be in the same directory as `main.py`
+   * Requires [ADB Platform Tools](https://developer.android.com/studio/releases/platform-tools) to be in the same directory as `main.py`
+       * Just extract `platform-tools` to your desktop and place `main.py` in that folder, should work when you run the script
 
 * [Batch Script](https://gist.github.com/AtlasTheProto/1f03c3aeac70c4af5b4f2fcd9b9273c0)
-   * Requires [adb.exe](https://developer.android.com/studio/releases/platform-tools), edit the path in line 2 to point to the directory where you extracted `platform-tools`
+   * Requires [ADB Platform Tools](https://developer.android.com/studio/releases/platform-tools), edit the path in line 2 to point to the directory where you extracted `platform-tools`
 
 ***
 
