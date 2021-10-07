@@ -28,6 +28,7 @@ The following programs serve to simplify the process of doing the above commands
 
 * [C# Application](https://github.com/AtlasTheProto/ADBForwarder) (One-click application, very easy to use)
    * May require [DOTNET 6 Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-6.0.0-rc.1-windows-x64-binaries) if it doesn't run
+   * Downloads ADB for you
 
 * [Python Script](https://canary.discord.com/channels/720612397580025886/720639083616927795/825100859305099344) (Very lightweight and simple, may require fiddling to set-up consistently)
    * Requires [Python 3](https://www.python.org/downloads/) and [PyWin32](https://pypi.org/project/pywin32/)
