@@ -63,7 +63,49 @@ ALVR requires a Chromium based browser to correctly display the dashboard. Chrom
 ## Connect headset and PC via a USB Cable
 Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-through-a-USB-connection).
 
-## Linux experimental build (PC side, Ubuntu 20.04)
+
+## Linux
+### Natively Packaged Repositories
+ `deb` and `rpm` repository users please note:
+ * Packages are built and provided free of charge on an as-is basis
+ * Formatting used for packages is:
+   <br/>`alvr_<alvr_version>-<epoch_time>-<shorthash>`
+   <br/>where the `shorthash` should be used to match the PC and headset versions
+ * Updates are provided in 2 channels, both included in the `repo` and `sources` files:
+   * Nightly (**enabled by default**) - Provides nightly builds of ALVR master **still manual; not actually every night yet**
+   * Stable - Provides stable builds of ALVR (though Linux support in and of itself is still experimental) **Not usable until PR 786 is merged**
+ * Repositories are load balanced; the two primary servers may be reached individually if necessary at:
+   * https://repo01.trae32566.org/#browse/browse
+   * https://repo02.trae32566.org/#browse/browse
+ * If packages seem to be missing on `repo01`, please check `repo02`; this is where builds are initially published.
+
+#### PC
+Native pre-packaged builds are available in repositories for:
+ * Debian 11, Ubuntu 20.04 (Focal), and Ubuntu 21.04 (Hirsute):
+```sh
+# Import OS info
+. /etc/os-release
+# Import GPG key
+wget -O- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' 2>/dev/null | gpg --dearmor | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg' > /dev/null
+# Grab correct repository
+wget -P '/etc/apt/sources.list.d/' "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources" 2>/dev/null
+apt-get update
+apt-get install alvr
+```
+ * Fedora 34+:
+```sh
+sudo rpm --import 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr'
+sudo wget -P '/etc/yum.repos.d/' 'https://repo.trae32566.org/repository/alvr_static/alvr.repo'
+dnf -y install alvr
+```
+These can also be downloaded and installed manually at: https://repo.trae32566.org/#browse/browse
+
+#### Headset
+Download and install the Android `apk` which matches your installed PC package short hash (ex: `900aceb6`):
+<br>https://repo.trae32566.org/#browse/browse:alvr_android
+
+### Portable Build
+#### Linux experimental build (PC side, Ubuntu 20.04)
 
 **Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-builds).
 
@@ -78,6 +120,6 @@ Some settings are required:
 * Microphone: OFF
 * Streaming protocol: UDP (TCP also worked for some people)
 
-If you do not install the correct version of FFmpeg systemwide, a common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg. 
+If you do not install the correct version of FFmpeg systemwide, a common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg.
 
 One of the solution is find out the path where you installed the new FFmpeg, and open two terminal and run `export LD_PATH_LIBRARY=/path/to/new/FFmpeg:$LD_PATH_LIBRARY`(eg: `export LD_PATH_LIBRARY=/usr/local/lib:$LD_PATH_LIBRARY`). Then run steam and alvr in the two terminals respectively.
