@@ -89,14 +89,14 @@ Native pre-packaged builds are available in repositories for:
 wget -qO- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg'
 # Grab correct repository
 wget -qP '/etc/apt/sources.list.d/' "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources"
-apt-get update
-apt-get install alvr
+sudo apt-get update
+sudo apt-get install alvr
 ```
  * Fedora 34+:
 ```sh
 sudo rpm --import 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr'
 sudo wget -qP '/etc/yum.repos.d/' 'https://repo.trae32566.org/repository/alvr_static/alvr.repo'
-dnf -y install alvr
+sudo dnf -y install alvr
 ```
 These can also be downloaded and installed manually at: https://repo.trae32566.org/#browse/browse
 
