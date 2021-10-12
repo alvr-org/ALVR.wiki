@@ -86,16 +86,16 @@ Native pre-packaged builds are available in repositories for:
 # Import OS info
 . /etc/os-release
 # Import GPG key
-wget -O- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' 2>/dev/null | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg' > /dev/null
+wget -qO- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' 2>/dev/null | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg'
 # Grab correct repository
-wget -P '/etc/apt/sources.list.d/' "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources" 2>/dev/null
+wget -qP '/etc/apt/sources.list.d/' "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources"
 apt-get update
 apt-get install alvr
 ```
  * Fedora 34+:
 ```sh
 sudo rpm --import 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr'
-sudo wget -P '/etc/yum.repos.d/' 'https://repo.trae32566.org/repository/alvr_static/alvr.repo'
+sudo wget -qP '/etc/yum.repos.d/' 'https://repo.trae32566.org/repository/alvr_static/alvr.repo'
 dnf -y install alvr
 ```
 These can also be downloaded and installed manually at: https://repo.trae32566.org/#browse/browse
