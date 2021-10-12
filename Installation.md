@@ -86,7 +86,7 @@ Native pre-packaged builds are available in repositories for:
 # Import OS info
 . /etc/os-release
 # Import GPG key
-wget -O- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' 2>/dev/null | gpg --dearmor | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg' > /dev/null
+wget -O- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' 2>/dev/null | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg' > /dev/null
 # Grab correct repository
 wget -P '/etc/apt/sources.list.d/' "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources" 2>/dev/null
 apt-get update
