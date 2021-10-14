@@ -1,6 +1,6 @@
 # Using ALVR through a USB connection
 
-## Configuration
+## ALVR Configuration
 
 ### ALVR Client (Headset):
 
@@ -13,20 +13,17 @@
 * Turn off client discovery in Settings > Connection.
 * Switch the connection streaming protocol to TCP in Settings > Connection.
 
-### SideQuest:
+## Letting your PC communicate with your HMD
 
-* These steps will need to be performed every time you connect your  headset.
-* If you haven't already, connect a USB cable from your PC to your headset. USB 2.0 will work fine but 3.0 and higher is best.
-* Run these adb commands in SideQuest: 
-    * `adb forward tcp:9943 tcp:9943`
-    * `adb forward tcp:9944 tcp:9944`
-* Keep SideQuest opened until you want to close the connection.
 
-### Alternatives to using SideQuest to forward ADB:
+The Quest and Go HMDs are Android devices, therefore, we can use [Android Device Bridge](https://developer.android.com/studio/command-line/adb) commands to tell the HMDs to look for data over USB, as well as Wi-Fi, using port forwarding.
 
-The following programs serve to simplify the process of doing the above commands in SideQuest, both of them will automatically reconnect the headset if the USB connection is lost.
+### Dedicated ADB Applications
 
-* [ADBForwarder](https://github.com/AtlasTheProto/ADBForwarder) (One-click application, very easy to use, very polished)
+
+The following programs serve to simplify the process of doing manual ADB commands, the top two will automatically reconnect the headset if the USB connection is interrupted. If you haven't already, connect a USB cable from your PC to your headset. USB 2.0 will work fine but 3.0 and higher is best.
+
+* [ADBForwarder](https://github.com/AtlasTheProto/ADBForwarder) (One-click application, very easy to use, very polished, and crossplatform)
    * Downloads ADB for you
 
 * [Python Script](https://canary.discord.com/channels/720612397580025886/720639083616927795/825100859305099344) (Very lightweight and simple, may require fiddling to set-up consistently)
@@ -36,6 +33,16 @@ The following programs serve to simplify the process of doing the above commands
 
 * [Batch Script](https://gist.github.com/AtlasTheProto/1f03c3aeac70c4af5b4f2fcd9b9273c0)
    * Requires [ADB Platform Tools](https://developer.android.com/studio/releases/platform-tools), edit the path in line 2 to point to the directory where you extracted `platform-tools`
+
+### SideQuest:
+
+* These steps will need to be performed every time you connect your headset.
+* If you haven't already, connect a USB cable from your PC to your headset. USB 2.0 will work fine but 3.0 and higher is best.
+* Run these adb commands in SideQuest: 
+    * `adb forward tcp:9943 tcp:9943`
+    * `adb forward tcp:9944 tcp:9944`
+* Keep SideQuest opened until you want to close the connection.
+
 
 ***
 
