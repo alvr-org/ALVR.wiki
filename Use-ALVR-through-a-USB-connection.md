@@ -26,7 +26,7 @@
 
 The following programs serve to simplify the process of doing the above commands in SideQuest, both of them will automatically reconnect the headset if the USB connection is lost.
 
-* [C# Application](https://github.com/AtlasTheProto/ADBForwarder) (One-click application, very easy to use, very polished)
+* [ADBForwarder](https://github.com/AtlasTheProto/ADBForwarder) (One-click application, very easy to use, very polished)
    * Downloads ADB for you
 
 * [Python Script](https://canary.discord.com/channels/720612397580025886/720639083616927795/825100859305099344) (Very lightweight and simple, may require fiddling to set-up consistently)
