@@ -72,8 +72,8 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
    <br/>`alvr_<alvr_version>-<epoch_time>-<shorthash>`
    <br/>where the `shorthash` should be used to match the PC and headset versions
  * Updates are provided in 2 channels, both included in the `repo` and `sources` files:
-   * Nightly (**enabled by default**) - Provides nightly builds of ALVR master **still manual; not actually every night yet**
-   * Stable - Provides stable builds of ALVR (though Linux support in and of itself is still experimental) **Not usable until PR 786 is merged**
+   * Nightly (**enabled by default**) - Provides automated nightly builds of ALVR master
+   * Stable - Provides stable builds of ALVR (though Linux support in and of itself is still experimental) **Not usable yet - still manual**
  * Repositories are load balanced; the two primary servers may be reached individually if necessary at:
    * https://repo01.trae32566.org/#browse/browse
    * https://repo02.trae32566.org/#browse/browse
@@ -81,7 +81,7 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 #### PC
 Native pre-packaged builds are available in repositories for:
- * Debian 11, Ubuntu 20.04 (Focal), and Ubuntu 21.04 (Hirsute):
+ * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), and Ubuntu 21.04 (Hirsute):
 ```sh
 # Import OS info
 . /etc/os-release
