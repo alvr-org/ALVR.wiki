@@ -3,7 +3,7 @@
 PC side:
 
 * Install SteamVR, **launch it once** then close it. This is to make sure it sets the environment correctly for ALVR.
-* Go to the latest release [download page](https://linkify.me/VDlDsdm). In the "Assets" section at the bottom download the ALVR Installer.
+* Go to the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest). In the "Assets" section at the bottom download the ALVR Installer.
 * Run the installer. If prompted, allow the execution in the SmartScreen popup. You need to give administrator permissions to install ALVR. For best compatibility do not change the installation folder.
 * Once the installation finished, launch ALVR. You are greeted with a setup wizard. Follow the setup to set the firewall rules and presets.
 
@@ -11,7 +11,7 @@ PC side:
 
 Headset side:
 
-* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://linkify.me/5sK5C7e).
+* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://sidequestvr.com/setup-howto).
 * Connect your headset to Sidequest. If you have an Oculus Quest 1/2 download the ALVR app [here](https://sidequestvr.com/app/9), if you have an Oculus Go download it [here](https://sidequestvr.com/app/2658)
 
 ### Usage
