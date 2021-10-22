@@ -11,7 +11,7 @@ PC side:
 
 Headset side:
 
-* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://sidequestvr.com/setup-howto).
+* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://linkify.me/5sK5C7e).
 * Connect your headset to Sidequest. If you have an Oculus Quest 1/2 download the ALVR app [here](https://sidequestvr.com/app/9), if you have an Oculus Go download it [here](https://sidequestvr.com/app/2658)
 
 ### Usage
