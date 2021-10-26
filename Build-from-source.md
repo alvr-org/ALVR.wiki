@@ -101,6 +101,15 @@ yay -S ffmpeg-vulkan
 ```
 However, for now, vulkan-headers must be downgraded to the earliest 1.2.x version. On arch, you can install "downgrade" from the AUR
 
+For the time being, the ffmpeg-vulkan AUR has some broken dependencies, this can be temporary bypassed by manually building the package then skipping the dependencies check on install. This can be done quickly with this script
+```
+git clone https://aur.archlinux.org/ffmpeg-vulkan.git ffmpeg-vulkan
+cd ffmpeg-vulkan
+makepkg
+sudo pacman -Udd *.zst
+# optional: remove this directory
+```
+
 ##### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
 - `sys-libs/libunwind`
