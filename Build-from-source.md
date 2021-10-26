@@ -109,6 +109,7 @@ makepkg
 sudo pacman -Udd *.zst
 # optional: remove this directory
 ```
+**Please note: This is not best solution to the problem, use with caution**
 
 ##### Gentoo
 - `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
