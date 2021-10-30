@@ -1,8 +1,9 @@
 # Building From Source
 
-Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
 ## Windows
+
+Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
 ### Server
 
@@ -32,14 +33,16 @@ cargo xtask build-client --release
 ```
 ALVR client APKs will be built as `/build/alvr_client_*.apk`.
 
-#### Note
- * You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
- * Note: If you have problems running `build-android-deps`:
-     1. Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
-     2. Open the latest workflow run
-     3. Download the artifact `android-deps`
-     4. Create a `deps` folder on the project root
-     5. Unzip `android-deps.zip` inside the `deps` folder. You should have the file `deps/rust-android-gradle/runst-android-0.8.3.jar`
+### Troubleshooting
+You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
+
+If you have problems running `build-android-deps`:
+
+1. Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
+2. Open the latest workflow run
+3. Download the artifact `android-deps`
+4. Create a `deps` folder on the project root
+5. Unzip `android-deps.zip` inside the `deps` folder. You should have the file `deps/rust-android-gradle/runst-android-0.8.3.jar`
 
 
 ## Linux
@@ -60,6 +63,7 @@ The build script located at `packaging/alvr_build_linux.sh` allows building of c
 ##### Note:
  * This must be run from _outside_ of the git repository; support for running inside will be added later
  * Fedora **client** builds are not recommended as they may potentially pollute the system Rust install; better support for this will be added later
+ * Releases prior to the merge of [PR 786](https://github.com/alvr-org/ALVR/pull/786) will not function due to a lack of required packaging files
 
 ##### Usage:
 ```
@@ -114,6 +118,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
     * `dev-lang/rust >= 1.51`
 
 * **Nix(OS)**
+
     Use the `shell.nix` in `packaging/nix`.
 
 * **Ubuntu / Pop!_OS 20.04**
