@@ -81,7 +81,7 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 #### PC
 Native pre-packaged builds are available in repositories for:
- * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), and Ubuntu 21.04 (Hirsute):
+ * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), Ubuntu 21.04 (Hirsute), Ubuntu 21.10 (Impish):
 ```sh
 # Import OS info
 . /etc/os-release
