@@ -32,7 +32,7 @@
 
 [Roadmap](https://github.com/alvr-org/ALVR/wiki/Roadmap)
 
-[Build from source](https://github.com/alvr-org/ALVR/wiki/Build-from-source)
+[Building From Source](https://github.com/alvr-org/ALVR/wiki/Building-From-Source)
 
 [How ALVR works](https://github.com/alvr-org/ALVR/wiki/How-ALVR-works)
 
