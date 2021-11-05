@@ -33,8 +33,9 @@ cargo xtask build-client --release
 ```
 ALVR client APKs will be built as `/build/alvr_client_*.apk`.
 
-### Troubleshooting
 You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
+
+### Troubleshooting
 
 If you have problems running `build-android-deps`:
 
