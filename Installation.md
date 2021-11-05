@@ -108,7 +108,7 @@ Download and install the Android `apk` which matches your installed PC package s
 ### Portable Build
 #### Linux experimental build (PC side, Ubuntu 20.04)
 
-**Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-builds).
+**Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Building-From-Source#Linux).
 
 * Install FFmpeg with VAAPI + DRM + Vulkan + x264 support. ([Build instructions for reference](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-builds), or just use this [ppa:savoury1/ffmpeg4](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg4) under Ubuntu)
 * Install SteamVR, **launch it once** then close it.
