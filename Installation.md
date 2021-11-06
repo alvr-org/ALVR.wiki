@@ -3,7 +3,7 @@
 PC side:
 
 * Install SteamVR, **launch it once** then close it. This is to make sure it sets the environment correctly for ALVR.
-* Go to the latest release [download page](https://linkify.me/VDlDsdm). In the "Assets" section at the bottom download the ALVR Installer.
+* Go to the latest release [download page](https://linkify.me/DeieB7e). In the "Assets" section at the bottom download the ALVR Installer.
 * Run the installer. If prompted, allow the execution in the SmartScreen popup. You need to give administrator permissions to install ALVR. For best compatibility do not change the installation folder.
 * Once the installation finished, launch ALVR. You are greeted with a setup wizard. Follow the setup to set the firewall rules and presets.
 
@@ -26,15 +26,15 @@ For any problem visit the [troubleshooting page](https://github.com/alvr-org/ALV
 There is also a portable version for the PC that requires more manual steps to make it work.
 
 * Install SteamVR and launch it once.
-* Download `alvr_server_windows.zip` from the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest).
+* Download `alvr_server_windows.zip` from the latest release [download page](https://linkify.me/DeieB7e).
 * Unzip into a path that contains only ASCII characters and has edit permissions without administrator rights.
 
 ## Prereleases
 
 If you want to get new features early or you want to help with testing you can install a prerelease version.
 
-You can download the latest beta release [here](https://github.com/alvr-org/ALVR/releases/).  
-You can download the latest nightly/alpha release [here](https://github.com/alvr-org/ALVR/releases/).
+You can download the latest beta release [here](https://linkify.me/DeieB7e).  
+You can download the latest nightly/alpha release [here](https://linkify.me/DeieB7e).
 
 You can install the nightly app for your headset from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
 
