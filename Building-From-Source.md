@@ -135,6 +135,13 @@ Normal build:
 cargo xtask build-server --release
 ```
 
+Nightly build (run first):
+```bash 
+cargo xtask bump-versions --nightly
+```
+
+**Note:** The Nightly command stamps the current date as the nightly (regardless of how old the checkout is), don't run it multiple times on the same checkout out repository (git clone a new one first) or it will continue to duplicate the date each time on the version string. ie: 16.0.0+nightly.2021.11.07+nightly.2021.11.07... etc...
+
 If the ffmpeg package provided by your distribution does not have vulkan support enabled (such as Ubuntu):
 ```bash
 cargo xtask build-server --release --bundle-ffmpeg
@@ -170,3 +177,5 @@ and
 cd /lib/x86_64-linux-gnu
 ln -s libffi.so.7 libffi.so.6
 ```
+
+A few dependencies are distro controlled, you can attempt to import the package at your own risk perhaps needing the use of alien or some forced import commands, but its not recommended (turns your system into a dependency hybrid mess), nor supported!
