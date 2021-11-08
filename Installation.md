@@ -3,7 +3,7 @@
 PC side:
 
 * Install SteamVR, **launch it once** then close it. This is to make sure it sets the environment correctly for ALVR.
-* Go to the latest release [download page](https://linkify.me/DeieB7e). In the "Assets" section at the bottom download the ALVR Installer.
+* Go to the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest). In the "Assets" section at the bottom download the ALVR Installer.
 * Run the installer. If prompted, allow the execution in the SmartScreen popup. You need to give administrator permissions to install ALVR. For best compatibility do not change the installation folder.
 * Once the installation finished, launch ALVR. You are greeted with a setup wizard. Follow the setup to set the firewall rules and presets.
 
@@ -11,7 +11,7 @@ PC side:
 
 Headset side:
 
-* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://linkify.me/5sK5C7e).
+* Install SideQuest on your PC and enable developer mode on the headset. You can follow [this guide](https://sidequestvr.com/setup-howto).
 * Connect your headset to Sidequest. If you have an Oculus Quest 1/2 download the ALVR app [here](https://sidequestvr.com/app/9), if you have an Oculus Go download it [here](https://sidequestvr.com/app/2658)
 
 ### Usage
@@ -26,15 +26,15 @@ For any problem visit the [troubleshooting page](https://github.com/alvr-org/ALV
 There is also a portable version for the PC that requires more manual steps to make it work.
 
 * Install SteamVR and launch it once.
-* Download `alvr_server_windows.zip` from the latest release [download page](https://linkify.me/DeieB7e).
+* Download `alvr_server_windows.zip` from the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest).
 * Unzip into a path that contains only ASCII characters and has edit permissions without administrator rights.
 
 ## Prereleases
 
 If you want to get new features early or you want to help with testing you can install a prerelease version.
 
-You can download the latest beta release [here](https://linkify.me/DeieB7e).  
-You can download the latest nightly/alpha release [here](https://linkify.me/DeieB7e).
+You can download the latest beta release [here](https://github.com/alvr-org/ALVR/releases/).  
+You can download the latest nightly/alpha release [here](https://github.com/alvr-org/ALVR/releases/).
 
 You can install the nightly app for your headset from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
 
@@ -81,7 +81,7 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 #### PC
 Native pre-packaged builds are available in repositories for:
- * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), and Ubuntu 21.04 (Hirsute):
+ * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), Ubuntu 21.04 (Hirsute), Ubuntu 21.10 (Impish):
 ```sh
 # Import OS info
 . /etc/os-release
@@ -89,7 +89,7 @@ Native pre-packaged builds are available in repositories for:
 wget -qO- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' | gpg --dearmor | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg' > /dev/null
 # Grab correct repository
 wget -qO- "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources" | sudo tee "/etc/apt/sources.list.d/alvr-${UBUNTU_CODENAME:-${ID}}.sources" > /dev/null
-chmod +r '/usr/share/keyrings/alvr-archive-keyring.gpg' "/etc/apt/sources.list.d/alvr-${UBUNTU_CODENAME:-${ID}}.sources"
+sudo chmod +r '/usr/share/keyrings/alvr-archive-keyring.gpg' "/etc/apt/sources.list.d/alvr-${UBUNTU_CODENAME:-${ID}}.sources"
 sudo apt-get update
 sudo apt-get install alvr
 ```
@@ -108,7 +108,7 @@ Download and install the Android `apk` which matches your installed PC package s
 ### Portable Build
 #### Linux experimental build (PC side, Ubuntu 20.04)
 
-**Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-builds).
+**Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Building-From-Source#Linux).
 
 * Install FFmpeg with VAAPI + DRM + Vulkan + x264 support. ([Build instructions for reference](https://github.com/alvr-org/ALVR/wiki/Build-from-source#linux-experimental-builds), or just use this [ppa:savoury1/ffmpeg4](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg4) under Ubuntu)
 * Install SteamVR, **launch it once** then close it.
