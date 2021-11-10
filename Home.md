@@ -10,7 +10,7 @@
 
 ## Configuration
 
-[Setup advice](https://github.com/alvr-org/ALVR/wiki/Setup-advice)
+[Information and Recommendations](https://github.com/alvr-org/ALVR/wiki/Configuration-Information-and-Recommendations)
 
 [ALVR client and server on separate networks](https://github.com/alvr-org/ALVR/wiki/ALVR-client-and-server-on-separate-networks)
 
