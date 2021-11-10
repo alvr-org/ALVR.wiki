@@ -11,7 +11,7 @@
 - A modern mid to high-end router and / or access point supporting at least 802.11AC (ideally 802.11AX) with regularly updated firmware is recommended
 
 ## Wireless
-### General best WiFi configuration practices:
+### General WiFi configuration best practices:
 - Any device that can be wired should be; each wireless device slows down the overall wireless network
 - Devices should have the fewest obstructions and be as close to the access point or router as possible
 - Any other wireless networks (ex: a printer's default wireless network) should be disabled; each network slows others down
