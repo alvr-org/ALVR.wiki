@@ -1,11 +1,10 @@
-# Building From Source
+ALVR can be built on Windows and Linux.
 
-
-## Windows
+# Windows
 
 Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
-### Server
+## Server
 
  * Install [rustup](https://rustup.rs/)
  * Install [LLVM](https://releases.llvm.org/download.html)
@@ -17,7 +16,7 @@ cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
 
-### Client
+## Client
 
  * Install [rustup](https://rustup.rs/)
  * Install [LLVM](https://releases.llvm.org/download.html)
@@ -46,27 +45,27 @@ If you have problems running `build-android-deps`:
 5. Unzip `android-deps.zip` inside the `deps` folder. You should have the file `deps/rust-android-gradle/runst-android-0.8.3.jar`
 
 
-## Linux
+# Linux
 **Note: Linux builds of ALVR are still experimental!**
 
-### Supported GPU Configurations
+## Supported GPU Configurations
 
  * AMD using radv is known to work, with hardware encoding
  * AMD using amdvlk does not work
  * NVIDIA using proprietary driver works, with software encoding
  * Intel is untested
 
-### Packaged Builds
+## Packaged Builds
 
-#### Deb and RPM Distributions
+### Deb and RPM Distributions
 The build script located at `packaging/alvr_build_linux.sh` allows building of client and server together or independently, along with installation of any necessary dependencies if requested. This script will respect existing git repositories; if you would like a specific release, simply clone this repository at the release tag you need, then run the script in the directory above the repository.
 
-##### Note:
+#### Note:
  * This must be run from _outside_ of the git repository; support for running inside will be added later
  * Fedora **client** builds are not recommended as they may potentially pollute the system Rust install; better support for this will be added later
  * Releases prior to the merge of [PR 786](https://github.com/alvr-org/ALVR/pull/786) will not function due to a lack of required packaging files
 
-##### Usage:
+#### Usage:
 ```
 Usage: alvr_build_linux.sh ACTION
 Description: Script to prepare the system and build ALVR package(s)
@@ -80,16 +79,16 @@ Arguments:
         --prep-only     Only prepare system for ALVR package build
 ```
 
-##### Example:
+#### Example:
 ```bash
 curl 'https://raw.githubusercontent.com/alvr-org/ALVR/master/packaging/alvr_build_linux.sh' > alvr_build_linux.sh
 chmod +x alvr_build_linux.sh
 ./alvr_build_linux.sh all
 ```
 
-### Unpackaged Builds
+## Unpackaged Builds
 
-#### Dependencies
+### Dependencies
 
 You need [rustup](https://rustup.rs/) and the following platform specific dependencies:
 
@@ -127,7 +126,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
     sudo apt install build-essential pkg-config libclang-dev libssl-dev libasound2-dev libgtk-3-dev libvulkan-dev libunwind-dev gcc-8 g++-8 yasm nasm curl libx264-dev libx265-dev libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libspeechd-dev libxkbcommon-dev libdrm-dev
     ```
 
-#### Building
+### Building
 **Note:** A YouTube tutorial for Ubuntu / Pop!\_OS 20.04 (and possibly others) is available [here](https://youtu.be/OtnsWxJ1FwY)
 
 Normal build:
@@ -148,7 +147,7 @@ cargo xtask build-server --release --bundle-ffmpeg
 ```
 
 
-#### Troubleshooting
+### Troubleshooting
 
 On some distributions, Steam Native runs ALVR a little better. To get Steam Native on Ubuntu run it with:
 ```bash
