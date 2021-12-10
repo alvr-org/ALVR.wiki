@@ -1,1 +1,0 @@
-<p align="center"> <img width="200" src="https://github.com/alvr-org/ALVR/blob/master/resources/alvr_combined_logo_hq.png"/> </p>
