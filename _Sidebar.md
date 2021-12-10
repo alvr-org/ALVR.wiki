@@ -1,5 +1,3 @@
-[Home](https://github.com/alvr-org/ALVR/wiki)
-
 **Start here**
 
 * [Installation](https://github.com/alvr-org/ALVR/wiki/Installation)
