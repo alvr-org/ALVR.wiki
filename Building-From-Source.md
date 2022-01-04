@@ -94,23 +94,34 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 * **Arch**
   ```bash
-  sudo pacman -S clang curl nasm pkgconf yasm vulkan-headers libva-mesa-driver
-  # Install ffmpeg-vulkan from the AUR
-  # Use either
-  paru -S ffmpeg-vulkan
-  yay -S ffmpeg-vulkan
+  sudo pacman -Syu clang curl nasm pkgconf yasm vulkan-headers libva-mesa-driver
   ```
-  However, for now, vulkan-headers must be downgraded to the earliest 1.2.x version. On arch, you can install "downgrade" from the AUR
-
-  For the time being, the ffmpeg-vulkan AUR has some broken dependencies, this can be temporary bypassed by manually building the package then skipping the dependencies check on install. This can be done quickly with this script
+  You may also need to install the [FFmpeg Vulkan AUR](https://aur.archlinux.org/packages/ffmpeg-vulkan/).
   ```bash
-  git clone https://aur.archlinux.org/ffmpeg-vulkan.git ffmpeg-vulkan
+  # This may be done with an AUR Helper...
+  yay -S ffmpeg-vulkan
+  paru -S ffmpeg-vulkan
+  # ... or manually (requires the fakeroot package)
+  git clone https://aur.archlinux.org/ffmpeg-vulkan.git
   cd ffmpeg-vulkan
-  makepkg
-  sudo pacman -Udd *.zst
-  # optional: remove this directory
+  makepkg -si
   ```
-  **Please note: This is not best solution to the problem, use with caution**
+  You will also need to downgrade the [Vulkan Headers package](https://archlinux.org/packages/extra/any/vulkan-headers/) to the earliest 1.2.X revision, this can be done using the [Downgrade utility](https://github.com/pbrisbin/downgrade).
+  ```bash
+  # An AUR helper could be used once again...
+  yay -S downgrade
+  paru -S downgrade
+
+  # ... or you could still do it manually
+  git clone https://aur.archlinux.org/downgrade.git
+  cd downgrade
+  makepkg -si
+
+  
+  sudo downgrade vulkan-headers
+  # In the proceeding prompt, find the earliest 1.2.X revision and enter it as your selection
+  ```
+
 
 * **Gentoo**
     * `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
