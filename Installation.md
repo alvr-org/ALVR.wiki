@@ -35,7 +35,7 @@ There is also a portable version for the PC that requires more manual steps to m
 If you want to get new features early or you want to help with testing you can install a prerelease version.
 
 You can download the latest beta release [here](https://github.com/alvr-org/ALVR/releases/).  
-You can download the latest nightly/alpha release [here](https://github.com/alvr-org/ALVR/releases/).
+You can download the latest nightly/alpha release [here](https://github.com/alvr-org/ALVR-nightly/releases/latest).
 
 You can install the nightly app for your headset from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
 
