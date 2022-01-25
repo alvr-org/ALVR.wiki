@@ -61,7 +61,6 @@ If you have problems running `build-android-deps`:
 The build script located at `packaging/alvr_build_linux.sh` allows building of client and server together or independently, along with installation of any necessary dependencies if requested. This script will respect existing git repositories; if you would like a specific release, simply clone this repository at the release tag you need, then run the script in the directory above the repository.
 
 #### Note:
- * This must be run from _outside_ of the git repository; support for running inside will be added later
  * Fedora **client** builds are not recommended as they may potentially pollute the system Rust install; better support for this will be added later
  * Releases prior to the merge of [PR 786](https://github.com/alvr-org/ALVR/pull/786) will not function due to a lack of required packaging files
 
@@ -81,9 +80,8 @@ Arguments:
 
 #### Example:
 ```bash
-curl 'https://raw.githubusercontent.com/alvr-org/ALVR/master/packaging/alvr_build_linux.sh' > alvr_build_linux.sh
-chmod +x alvr_build_linux.sh
-./alvr_build_linux.sh all
+git clone https://github.com/alvr-org/ALVR.git
+./ALVR/packaging/alvr_build_linux.sh all
 ```
 
 ## Unpackaged Builds
