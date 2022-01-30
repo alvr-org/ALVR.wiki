@@ -20,10 +20,9 @@ ALVR server will be built into `/build/alvr_server_windows`.
 
  * Install [rustup](https://rustup.rs/)
  * Install [LLVM](https://releases.llvm.org/download.html)
- * Latest version of [Android Studio](https://developer.android.com/studio), SDK level 30, NDK v22
+ * Android Studio v2020.3 (v2021.1 and later does not work)
  * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
  * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
- * For building Android dependencies (optional): [Python](https://www.microsoft.com/store/productId/9P7QFQMJRFP7)
 
 On the repository root execute:
 ```
@@ -33,17 +32,6 @@ cargo xtask build-client --release
 ALVR client APKs will be built as `/build/alvr_client_*.apk`.
 
 You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
-
-### Troubleshooting
-
-If you have problems running `build-android-deps`:
-
-1. Go to the [nightly CI runs list](https://github.com/alvr-org/ALVR-nightly/actions)
-2. Open the latest workflow run
-3. Download the artifact `android-deps`
-4. Create a `deps` folder on the project root
-5. Unzip `android-deps.zip` inside the `deps` folder. You should have the file `deps/rust-android-gradle/runst-android-0.8.3.jar`
-
 
 # Linux
 **Note: Linux builds of ALVR are still experimental!**
