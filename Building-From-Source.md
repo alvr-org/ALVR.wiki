@@ -51,6 +51,7 @@ The build script located at `packaging/alvr_build_linux.sh` allows building of c
 #### Note:
  * Fedora **client** builds are not recommended as they may potentially pollute the system Rust install; better support for this will be added later
  * Releases prior to the merge of [PR 786](https://github.com/alvr-org/ALVR/pull/786) will not function due to a lack of required packaging files
+ * This script is designed to request superuser permissions only when neccessary; do not run it as root
 
 #### Usage:
 ```
