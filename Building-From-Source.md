@@ -110,7 +110,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 
 * **Gentoo**
-    * `media-video/ffmpeg >= 4.4 [encode vulkan vaapi]`
+    * `media-video/ffmpeg >= 4.4 [encode libdrm vulkan vaapi]`
     * `sys-libs/libunwind`
     * `dev-lang/rust >= 1.51`
 
