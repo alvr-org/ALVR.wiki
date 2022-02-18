@@ -16,6 +16,12 @@ cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
 
+To compile with software encoding support execute:
+```
+cargo xtask build-server --release --gpl
+```
+This will download and use FFmpeg binaries that are GPL licensed.
+
 ## Client
 
  * Install [rustup](https://rustup.rs/)
