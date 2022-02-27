@@ -30,14 +30,11 @@ There is also a portable version for the PC that requires more manual steps to m
 * Download `alvr_server_windows.zip` from the latest release [download page](https://github.com/alvr-org/ALVR/releases/latest).
 * Unzip into a path that contains only ASCII characters and has edit permissions without administrator rights.
 
-## Prereleases
+## Nightly
 
-If you want to get new features early or you want to help with testing you can install a prerelease version.
+If you want to get new features early or you want to help with testing you can install a nightly version.
 
-You can download the latest beta release [here](https://github.com/alvr-org/ALVR/releases/).  
-You can download the latest nightly/alpha release [here](https://github.com/alvr-org/ALVR-nightly/releases/latest).
-
-You can install the nightly app for your headset from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
+Download the latest nightly server [here](https://github.com/alvr-org/ALVR-nightly/releases/latest). Download the latest nightly client from Sidequest ([Quest version](https://sidequestvr.com/app/2281), [Go version](https://sidequestvr.com/app/2580)).
 
 Since nightly releases can be unstable, for maximum compatibility always use matching versions for PC and headset. They are updated once a day.
 
