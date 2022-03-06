@@ -4,14 +4,17 @@ ALVR can be built on Windows and Linux.
 
 Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
-## Server
+### Prerequisites
 
- * Install [rustup](https://rustup.rs/)
- * Install [LLVM](https://releases.llvm.org/download.html)
- * Install MSVC compiler (for example from C++ build tools with [Visual Studio](https://visualstudio.microsoft.com/downloads))
+ * [Chocolatey](https://chocolatey.org/install)
+ * [rustup](https://rustup.rs/). Alternatively install with: `choco install rustup.install` 
+
+## Server
+Install [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads). Alternatively install with: `choco install visualstudio2019buildtools`
 
 On the repository root execute:
 ```
+cargo xtask prepare-deps --platform windows
 cargo xtask build-server --release
 ```
 ALVR server will be built into `/build/alvr_server_windows`.
@@ -24,16 +27,14 @@ This will download and use FFmpeg binaries that are GPL licensed.
 
 ## Client
 
- * Install [rustup](https://rustup.rs/)
- * Install [LLVM](https://releases.llvm.org/download.html)
  * Android Studio v2020.3 (v2021.1 and later does not work)
  * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
  * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
 
 On the repository root execute:
 ```
-cargo xtask build-android-deps
-cargo xtask build-client --release
+cargo xtask prepare-deps --platform android
+cargo xtask build-client --platform oculus_quest --release 
 ```
 ALVR client APKs will be built as `/build/alvr_client_*.apk`.
 
@@ -140,14 +141,15 @@ cargo xtask build-server --release
 
 Nightly build (run first):
 ```bash 
-cargo xtask bump-versions --nightly
+cargo xtask bump --nightly
 ```
 
 **Note:** The Nightly command stamps the current date as the nightly (regardless of how old the checkout is), don't run it multiple times on the same checkout out repository (git clone a new one first) or it will continue to duplicate the date each time on the version string. ie: 16.0.0+nightly.2021.11.07+nightly.2021.11.07... etc...
 
 If the ffmpeg package provided by your distribution does not have vulkan support enabled (such as Ubuntu):
 ```bash
-cargo xtask build-server --release --bundle-ffmpeg
+cargo xtask prepare-deps --platform linux [--no-nvidia]
+cargo xtask build-server --release --gpl
 ```
 
 
