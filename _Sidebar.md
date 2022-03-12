@@ -6,6 +6,8 @@
 
 * [Hand tracking controller bindings](https://github.com/alvr-org/ALVR/wiki/Hand-tracking-controller-bindings)
 
+* [Other resources](https://github.com/alvr-org/ALVR/wiki/Other-resources)
+
 ***
 
 **Configuration**
