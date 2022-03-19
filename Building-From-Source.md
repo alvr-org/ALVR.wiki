@@ -162,6 +162,11 @@ cargo xtask bump --nightly
 # Docker
 You can also build the client using Docker: https://gist.github.com/m00nwtchr/fae4424ff6cda5772bf624a08005e43e
 
+Bash:
+```bash
+docker run --rm -v "$(pwd):/data" $(curl https://gist.githubusercontent.com/m00nwtchr/fae4424ff6cda5772bf624a08005e43e/raw/Dockerfile | docker build - 2>&1 | grep writing | awk '{print $4}')
+```
+
 ### Troubleshooting
 
 On some distributions, Steam Native runs ALVR a little better. To get Steam Native on Ubuntu run it with:
