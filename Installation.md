@@ -80,8 +80,10 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 #### PC
 ##### Arch Linux
 Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup> or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
+
 Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
 
+#### Debian / Ubuntu / Pop OS
 Native pre-packaged builds are available in repositories for:
  * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), Ubuntu 21.04 (Hirsute), Ubuntu 21.10 (Impish):
 ```sh
