@@ -47,7 +47,7 @@ You can debug the client normally by opening the Android Studio project at `alvr
 
  * AMD using radv is known to work, with hardware encoding
  * AMD using amdvlk does not work
- * NVIDIA using proprietary driver works, with software encoding
+ * NVIDIA using proprietary driver works, with hardware encoding.
  * Intel is untested
 
 ## Packaged Builds
@@ -100,22 +100,6 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
   cd ffmpeg-vulkan
   makepkg -si
   ```
-  You will also need to downgrade the [Vulkan Headers package](https://archlinux.org/packages/extra/any/vulkan-headers/) to the earliest 1.2.X revision, this can be done using the [Downgrade utility](https://github.com/pbrisbin/downgrade).
-  ```bash
-  # An AUR helper could be used once again...
-  yay -S downgrade
-  paru -S downgrade
-
-  # ... or you could still do it manually
-  git clone https://aur.archlinux.org/downgrade.git
-  cd downgrade
-  makepkg -si
-
-  
-  sudo downgrade vulkan-headers
-  # In the proceeding prompt, find the earliest 1.2.X revision and enter it as your selection
-  ```
-
 
 * **Gentoo**
     * `media-video/ffmpeg >= 4.4 [encode libdrm vulkan vaapi]`
