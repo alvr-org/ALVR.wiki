@@ -52,7 +52,7 @@ You can debug the client normally by opening the Android Studio project at `alvr
 
 ## Packaged Builds
 
-### Deb and RPM Distributions
+#### Deb and RPM Distributions
 The build script located at `packaging/alvr_build_linux.sh` allows building of client and server together or independently, along with installation of any necessary dependencies if requested. This script will respect existing git repositories; if you would like a specific release, simply clone this repository at the release tag you need, then run the script in the directory above the repository.
 
 #### Note:
@@ -80,7 +80,7 @@ git clone https://github.com/alvr-org/ALVR.git
 ./ALVR/packaging/alvr_build_linux.sh all
 ```
 
-## Unpackaged Builds
+## Server
 
 ### Dependencies
 
@@ -90,7 +90,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
   ```bash
   sudo pacman -Syu clang curl nasm pkgconf yasm vulkan-headers libva-mesa-driver
   ```
-  You may also need to install the [FFmpeg Vulkan AUR](https://aur.archlinux.org/packages/ffmpeg-vulkan/).
+  You may also need to install the [ffmpeg-vulkan](https://aur.archlinux.org/packages/ffmpeg-vulkan/)<sup>AUR</sup> package.
   ```bash
   # This may be done with an AUR Helper...
   yay -S ffmpeg-vulkan
@@ -136,6 +136,31 @@ cargo xtask prepare-deps --platform linux [--no-nvidia]
 cargo xtask build-server --release --gpl
 ```
 
+## Client
+
+### Dependencies
+* **Arch**
+  ```bash
+  sudo pacman -Syu git unzip rustup cargo jre11-openjdk-headless jdk8-openjdk clang python libxtst fontconfig lib32-gcc-libs lib32-glibc libxrender
+  ```
+  - Android SDK (can be installed using [android-sdk](https://aur.archlinux.org/packages/android-sdk)<sup>AUR</sup>)
+  ```bash
+  sudo ${ANDROID_HOME}/tools/bin/sdkmanager "patcher;v4" "ndk;22.0.7026061" "cmake;3.10.2.4988404" "platforms;android-31" "build-tools;32.0.0"
+  ```
+
+### Building
+```bash
+cargo xtask prepare-deps --platform android
+cargo xtask build-client --platform oculus_quest --release
+```
+
+Nightly build (run first):
+```bash 
+cargo xtask bump --nightly
+```
+
+# Docker
+You can also build the client using Docker: https://gist.github.com/m00nwtchr/fae4424ff6cda5772bf624a08005e43e
 
 ### Troubleshooting
 
