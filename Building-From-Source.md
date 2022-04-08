@@ -7,10 +7,12 @@ Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 ### Prerequisites
 
  * [Chocolatey](https://chocolatey.org/install)
+ * [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads). Alternatively install with: `choco install visualstudio2019buildtools`
  * [rustup](https://rustup.rs/). Alternatively install with: `choco install rustup.install` 
 
 ## Server
-Install [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads). Alternatively install with: `choco install visualstudio2019buildtools`
+
+**Note: These instructions are for the master branch**
 
 On the repository root execute:
 ```
