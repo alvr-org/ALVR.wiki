@@ -12,14 +12,14 @@ Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 
 ## Server
 
-**Note: These instructions are for the master branch**
+**Note: These instructions are for the master branch.**
 
 On the repository root execute:
 ```
 cargo xtask prepare-deps --platform windows
 cargo xtask build-server --release
 ```
-ALVR server will be built into `/build/alvr_server_windows`.
+ALVR server will be built into `build/alvr_server_windows/`.
 
 To compile with software encoding support execute:
 ```
@@ -29,7 +29,7 @@ This will download and use FFmpeg binaries that are GPL licensed.
 
 ## Client
 
- * Android Studio v2020.3 (v2021.1 and later does not work)
+ * Android Studio v2020.3 (v2021.1 and later do not work)
  * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
  * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
 
@@ -38,9 +38,9 @@ On the repository root execute:
 cargo xtask prepare-deps --platform android
 cargo xtask build-client --platform oculus_quest --release 
 ```
-ALVR client APKs will be built as `/build/alvr_client_*.apk`.
+ALVR client will be built into `build/alvr_client_<platform>/`.
 
-You can debug the client normally by opening the Android Studio project at `alvr/client/android`.
+You can debug the client normally by opening the Android Studio project at `android/`.
 
 # Linux
 **Note: Linux builds of ALVR are still experimental!**
