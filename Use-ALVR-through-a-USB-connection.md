@@ -30,7 +30,7 @@ The following programs serve to wrap and simplify the process of doing manual AD
    * Downloads ADB for you
    * Cross-platform (Windows & Linux with Mono)
 
-* [**Python Script**](https://canary.discord.com/channels/720612397580025886/720639083616927795/825100859305099344) 
+* [**Python Script**](https://gist.github.com/Bad-At-Usernames/684784f42cbb69e22688a21173ec263d) 
    * Lightweight and simple
    * Requires [Python 3](https://www.python.org/downloads/) and [PyWin32](https://pypi.org/project/pywin32/)
    * Requires [ADB Platform Tools](https://developer.android.com/studio/releases/platform-tools) to be in the same directory as `main.py`
