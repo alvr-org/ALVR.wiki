@@ -42,8 +42,6 @@ cargo xtask build-client --platform oculus_quest --release
 ```
 ALVR client will be built into `build/alvr_client_<platform>/`.
 
-You can debug the client normally by opening the Android Studio project at `android/`.
-
 # Linux
 **Note: Linux builds of ALVR are still experimental!**
 
