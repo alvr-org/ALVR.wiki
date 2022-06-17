@@ -118,24 +118,16 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
     ```
 
 ### Building
-**Note:** A YouTube tutorial for Ubuntu / Pop!\_OS 20.04 (and possibly others) is available [here](https://youtu.be/OtnsWxJ1FwY)
 
-Normal build:
+Bundled version:
+```bash
+cargo xtask prepare-deps --platform linux --gpl [--no-nvidia]
+cargo xtask build-server --release --gpl
+```
+
+To use the system ffmpeg install (you need a ffmpeg version with vulkan) you just run:
 ```bash
 cargo xtask build-server --release
-```
-
-Nightly build (run first):
-```bash 
-cargo xtask bump --nightly
-```
-
-**Note:** The Nightly command stamps the current date as the nightly (regardless of how old the checkout is), don't run it multiple times on the same checkout out repository (git clone a new one first) or it will continue to duplicate the date each time on the version string. ie: 16.0.0+nightly.2021.11.07+nightly.2021.11.07... etc...
-
-If the ffmpeg package provided by your distribution does not have vulkan support enabled (such as Ubuntu):
-```bash
-cargo xtask prepare-deps --platform linux [--no-nvidia]
-cargo xtask build-server --release --gpl
 ```
 
 ## Client
@@ -147,18 +139,13 @@ cargo xtask build-server --release --gpl
   ```
   - Android SDK (can be installed using [android-sdk](https://aur.archlinux.org/packages/android-sdk)<sup>AUR</sup>)
   ```bash
-  sudo ${ANDROID_HOME}/tools/bin/sdkmanager "patcher;v4" "ndk;22.0.7026061" "cmake;3.10.2.4988404" "platforms;android-31" "build-tools;32.0.0"
+  sudo ${ANDROID_HOME}/tools/bin/sdkmanager "patcher;v4" "ndk;22.1.7171670" "cmake;3.10.2.4988404" "platforms;android-31" "build-tools;32.0.0"
   ```
 
 ### Building
 ```bash
 cargo xtask prepare-deps --platform android
 cargo xtask build-client --platform oculus_quest --release
-```
-
-Nightly build (run first):
-```bash 
-cargo xtask bump --nightly
 ```
 
 # Docker
