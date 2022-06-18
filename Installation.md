@@ -107,10 +107,6 @@ These can also be downloaded and installed manually at: https://repo.trae32566.o
 
 Note: The repositories are outdated, for a up-to-date version download a build from [Releases](https://github.com/alvr-org/ALVR/releases).
 
-#### Headset
-Download and install the Android `apk` which matches your installed PC package short hash (ex: `900aceb6`):
-<br>https://repo.trae32566.org/#browse/browse:alvr_android
-
 ### Portable Build
 #### Linux experimental build (PC side, Ubuntu 20.04)
 
