@@ -64,7 +64,7 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 # Linux
 ## Arch Linux
-* Install a `rustup` and a rust toolchain, if you don't have it: https://wiki.archlinux.org/title/Rust#Arch_Linux_package.
+* Install `rustup` and a rust toolchain, if you don't have it: https://wiki.archlinux.org/title/Rust#Arch_Linux_package.
 * Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup>, [alvr-nightly](https://aur.archlinux.org/packages/alvr-nightly)<sup>AUR</sup>, or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
 * Install SteamVR, **launch it once** then close it.
 * Run `alvr_launcher` or ALVR from your DE's application launcher.
