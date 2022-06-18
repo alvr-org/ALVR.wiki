@@ -63,8 +63,10 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 
 # Linux
+
 ## Arch Linux
-* Install `rustup` and a rust toolchain, if you don't have it: https://wiki.archlinux.org/title/Rust#Arch_Linux_package.
+
+* Install `rustup` and a rust toolchain, if you don't have it: <https://wiki.archlinux.org/title/Rust#Arch_Linux_package>.
 * Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup>, [alvr-nightly](https://aur.archlinux.org/packages/alvr-nightly)<sup>AUR</sup>, or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
 * Install SteamVR, **launch it once** then close it.
 * Run `alvr_launcher` or ALVR from your DE's application launcher.
@@ -72,12 +74,35 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
 
 ## Other
+
 * Install FFmpeg with VAAPI/NVENC + DRM + Vulkan + x264/x265 support. You can use this [ppa:savoury1/ffmpeg5](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg5) under Ubuntu, or download `alvr_server_portable.tar.gz` which has ffmpeg bundled.
 * Install SteamVR, **launch it once** then close it.
 * Download `alvr_server_linux(_portable).tar.gz` from the release [download page](https://github.com/alvr-org/ALVR/releases/latest).
 * Run `bin/alvr_launcher`
 
-
 If you do not install the correct version of FFmpeg systemwide, a common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg.
 
 One of the solution is find out the path where you installed the new FFmpeg, and open two terminal and run `export LD_PATH_LIBRARY=/path/to/new/FFmpeg:$LD_PATH_LIBRARY`(eg: `export LD_PATH_LIBRARY=/usr/local/lib:$LD_PATH_LIBRARY`). Then run steam and alvr in the two terminals respectively.
+
+## Audio Setup
+
+* For PipeWire, install `pipewire-alsa` and `pipewire-pulse`
+* `pavucontrol` and `pactl`
+
+Note: PulseAudio emulation is only used to use PulseAudio tools.
+
+### Game Audio
+
+* Enable Game Audio in ALVR dashboard.
+* Select `pipewire` or `pulse` as the device.
+* Connect with headset and wait until streaming starts.
+* In `pavucontrol` set the device ALVR is recording from to "Monitor of \<your audio output\>". You might have to set "Show:" to "All Streams" for it to show up.
+* Any audio should now be played on the headset, optionally you can mute the audio output.
+
+### Microphone
+
+* Run: `pactl load-module module-null-sink sink_name=VirtMain` (will have to be ran every time you restart/relog)
+* Enable microphone streaming in ALVR dashboard.
+* Connect with headset and wait until streaming starts.
+* In `pavucontrol` set ALVR Playback to "VirtMain"
+* Set "Monitor of VirtMain" as your microphone.
