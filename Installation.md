@@ -79,7 +79,7 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 #### PC
 ##### Arch Linux
-Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup> or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
+Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup>, [alvr-nightly](https://aur.archlinux.org/packages/alvr-nightly)<sup>AUR</sup>, or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
 
 Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
 
@@ -104,6 +104,8 @@ sudo dnf config-manager --add-repo 'https://repo.trae32566.org/repository/alvr_s
 sudo dnf -y install alvr
 ```
 These can also be downloaded and installed manually at: https://repo.trae32566.org/#browse/browse
+
+Note: The repositories are outdated, for a up-to-date version download a build from Releases.
 
 #### Headset
 Download and install the Android `apk` which matches your installed PC package short hash (ex: `900aceb6`):
