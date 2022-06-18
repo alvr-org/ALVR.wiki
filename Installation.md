@@ -64,6 +64,8 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 
 # Linux
 
+Unless you are using a nightly version, make sure all audio streaming options are disabled.
+
 ## Arch Linux
 
 * Install `rustup` and a rust toolchain, if you don't have it: <https://wiki.archlinux.org/title/Rust#Arch_Linux_package>.
