@@ -67,7 +67,7 @@ Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-throug
 * Install a `rustup` and a rust toolchain, if you don't have it: https://wiki.archlinux.org/title/Rust#Arch_Linux_package.
 * Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup>, [alvr-nightly](https://aur.archlinux.org/packages/alvr-nightly)<sup>AUR</sup>, or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
 * Install SteamVR, **launch it once** then close it.
-* Run `alvr_launcher`
+* Run `alvr_launcher` or ALVR from your DE's application launcher.
 
 Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
 
