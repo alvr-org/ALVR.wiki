@@ -69,16 +69,9 @@ Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup>, [alvr-nig
 Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
 
 ## Other
-See the [download page](https://github.com/alvr-org/ALVR/releases/latest).
-
-## Portable Build
-### Linux experimental build (PC side, Ubuntu 20.04)
-
-**Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Building-From-Source#Linux).
-
-* Install FFmpeg with VAAPI/NVENC + DRM + Vulkan + x264/x265 support. You can use this [ppa:savoury1/ffmpeg5](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg5) under Ubuntu.
+* Install FFmpeg with VAAPI/NVENC + DRM + Vulkan + x264/x265 support. You can use this [ppa:savoury1/ffmpeg5](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg5) under Ubuntu, or download `alvr_server_portable.tar.gz` which has ffmpeg bundled.
 * Install SteamVR, **launch it once** then close it.
-* Download `alvr_server_linux.tar.gz` from the [nightly releases page](https://github.com/alvr-org/ALVR-nightly/releases)
+* Download `alvr_server_linux(_portable).tar.gz` from the release [download page](https://github.com/alvr-org/ALVR/releases/latest).
 
 If you do not install the correct version of FFmpeg systemwide, a common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg.
 
