@@ -88,7 +88,7 @@ One of the solution is find out the path where you installed the new FFmpeg, and
 
 ## Audio Setup
 
-* Until next major (`v19`) release, you must use the nightly version of ALVR.
+* Until next major release (`v19`), you must use the nightly version of ALVR.
 * For PipeWire, install `pipewire-alsa` and `pipewire-pulse`
 * `pavucontrol` and `pactl`
 
