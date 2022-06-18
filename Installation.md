@@ -62,71 +62,28 @@ ALVR requires a Chromium based browser to correctly display the dashboard. Chrom
 Check out the guide [here](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-through-a-USB-connection).
 
 
-## Linux
-### Natively Packaged Repositories
- `deb` and `rpm` repository users please note:
- * Packages are built and provided free of charge on an as-is basis
- * Formatting used for packages is:
-   <br/>`alvr_<alvr_version>-<epoch_time>-<shorthash>`
-   <br/>where the `shorthash` should be used to match the PC and headset versions
- * Updates are provided in 2 channels, both included in the `repo` and `sources` files:
-   * Nightly (**enabled by default**) - Provides automated nightly builds of ALVR master
-   * Stable - Provides stable builds of ALVR (though Linux support in and of itself is still experimental) **UNRELEASED**
- * Repositories are load balanced; the two primary servers may be reached individually if necessary at:
-   * https://repo01.trae32566.org/#browse/browse
-   * https://repo02.trae32566.org/#browse/browse
- * If packages seem to be missing on `repo01`, please check `repo02`; this is where builds are initially published.
-
-#### PC
-##### Arch Linux
+# Linux
+## Arch Linux
 Install [alvr](https://aur.archlinux.org/packages/alvr)<sup>AUR</sup>, [alvr-nightly](https://aur.archlinux.org/packages/alvr-nightly)<sup>AUR</sup>, or [alvr-git](https://aur.archlinux.org/packages/alvr-git)<sup>AUR</sup>
 
 Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
 
-#### Debian / Ubuntu / Pop! OS
-Native pre-packaged builds are available in repositories for:
- * Debian 11, Pop!_OS, Ubuntu 20.04 (Focal), Ubuntu 21.04 (Hirsute), Ubuntu 21.10 (Impish):
-```sh
-# Import OS info
-. /etc/os-release
-# Import GPG key
-wget -qO- 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr' | gpg --dearmor | sudo tee '/usr/share/keyrings/alvr-archive-keyring.gpg' > /dev/null
-# Grab correct repository
-wget -qO- "https://repo.trae32566.org/repository/alvr_static/alvr-${UBUNTU_CODENAME:-${ID}}.sources" | sudo tee "/etc/apt/sources.list.d/alvr-${UBUNTU_CODENAME:-${ID}}.sources" > /dev/null
-sudo chmod +r '/usr/share/keyrings/alvr-archive-keyring.gpg' "/etc/apt/sources.list.d/alvr-${UBUNTU_CODENAME:-${ID}}.sources"
-sudo apt-get update
-sudo apt-get install alvr
-```
- * Fedora 34+:
-```sh
-sudo rpm --import 'https://repo.trae32566.org/repository/alvr_static/RPM-GPG-KEY-alvr'
-sudo dnf config-manager --add-repo 'https://repo.trae32566.org/repository/alvr_static/alvr.repo'
-sudo dnf -y install alvr
-```
-These can also be downloaded and installed manually at: https://repo.trae32566.org/#browse/browse
+## Other
+See the [download page](https://github.com/alvr-org/ALVR/releases/latest).
 
-Note: The repositories are outdated, for a up-to-date version download a build from [Releases](https://github.com/alvr-org/ALVR/releases).
-
-### Portable Build
-#### Linux experimental build (PC side, Ubuntu 20.04)
+## Portable Build
+### Linux experimental build (PC side, Ubuntu 20.04)
 
 **Warning:** These instructions are not officially supported, you may have better luck following [this page](https://github.com/alvr-org/ALVR/wiki/Building-From-Source#Linux).
 
-* Install FFmpeg with VAAPI + DRM + Vulkan + x264 support (Build instructions above may be used for reference), or just use this [ppa:savoury1/ffmpeg4](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg4) under Ubuntu)
+* Install FFmpeg with VAAPI/NVENC + DRM + Vulkan + x264/x265 support. You can use this [ppa:savoury1/ffmpeg5](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg5) under Ubuntu.
 * Install SteamVR, **launch it once** then close it.
-* Download `alvr_server_ubuntu_20_04.zip` from the [nightly releases page](https://github.com/alvr-org/ALVR-nightly/releases)
-
-Some settings are required:
-* Foveated encoding: OFF
-* Color correction: OFF
-* Game audio: OFF
-* Microphone: OFF
-* Streaming protocol: UDP (TCP also worked for some people)
+* Download `alvr_server_linux.tar.gz` from the [nightly releases page](https://github.com/alvr-org/ALVR-nightly/releases)
 
 If you do not install the correct version of FFmpeg systemwide, a common problem is the server crashing or failing to show images on the headset because SteamVR loads the wrong version of FFmpeg.
 
 One of the solution is find out the path where you installed the new FFmpeg, and open two terminal and run `export LD_PATH_LIBRARY=/path/to/new/FFmpeg:$LD_PATH_LIBRARY`(eg: `export LD_PATH_LIBRARY=/usr/local/lib:$LD_PATH_LIBRARY`). Then run steam and alvr in the two terminals respectively.
 
-### Setup Audio
+## Setup Audio
 
 Audio is difficult to make it work on Linux. There is a script that can help with the setup: https://github.com/20PercentRendered/ALVR-audio
