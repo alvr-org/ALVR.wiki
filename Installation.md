@@ -73,8 +73,6 @@ Unless you are using a nightly version, make sure all audio streaming options ar
 * Install SteamVR, **launch it once** then close it.
 * Run `alvr_launcher` or ALVR from your DE's application launcher.
 
-Note: alvr-git *is not* a nightly build of ALVR, to use it you need to compile the client from source.
-
 ## Other
 
 * Install FFmpeg with VAAPI/NVENC + DRM + Vulkan + x264/x265 support. You can use this [ppa:savoury1/ffmpeg5](https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg5) under Ubuntu, or download `alvr_server_portable.tar.gz` which has ffmpeg bundled.
