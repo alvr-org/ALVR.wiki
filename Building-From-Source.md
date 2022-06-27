@@ -42,6 +42,17 @@ cargo xtask build-client --platform oculus_quest --release
 ```
 ALVR client will be built into `build/alvr_client_<platform>/`.
 
+### Other client repositories (e.g. alvr-gearvr-go)
+
+Clone the repository recursively (using `--recurse-submodules`)
+
+```
+cd ALVR
+cargo xtask build-client-lib --release
+```
+
+Then build with Android Studio.
+
 # Linux
 **Note: Linux builds of ALVR are still experimental!**
 
