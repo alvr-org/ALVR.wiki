@@ -48,7 +48,7 @@ Clone the repository recursively (using `--recurse-submodules`)
 
 ```
 cd ALVR
-cargo xtask build-client-lib --release
+cargo xtask prepare-deps --platform android
 ```
 
 Then build with Android Studio.
