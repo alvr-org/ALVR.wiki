@@ -38,7 +38,7 @@ This will download and use FFmpeg binaries that are GPL licensed.
 On the repository root execute:
 ```
 cargo xtask prepare-deps --platform android
-cargo xtask build-client --platform oculus_quest --release 
+cargo xtask build-client --release 
 ```
 ALVR client will be built into `build/alvr_client_<platform>/`.
 
@@ -156,7 +156,7 @@ cargo xtask build-server --release
 ### Building
 ```bash
 cargo xtask prepare-deps --platform android
-cargo xtask build-client --platform oculus_quest --release
+cargo xtask build-client --release
 ```
 
 # Docker
