@@ -7,7 +7,6 @@ Preferred IDE (optional): Visual Studio Code with rust-analyzer extension
 ### Prerequisites
 
  * [Chocolatey](https://chocolatey.org/install)
- * [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads). Alternatively install with: `choco install visualstudio2022buildtools`
  * [rustup](https://rustup.rs/). Alternatively install with: `choco install rustup.install` 
 
 ## Server
@@ -29,7 +28,7 @@ This will download and use FFmpeg binaries that are GPL licensed.
 
 ## Client
 
- * Android Studio
+ * [Android Studio](https://developer.android.com/studio)
  * NDK r22b/22.1.7171670 (later releases won't work)
  * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
  * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
