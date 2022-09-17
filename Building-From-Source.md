@@ -158,7 +158,7 @@ cargo xtask prepare-deps --platform android
 cargo xtask build-client --release
 ```
 
-# Docker
+### Docker
 You can also build the client using Docker: https://gist.github.com/m00nwtchr/fae4424ff6cda5772bf624a08005e43e
 
 ### Troubleshooting
