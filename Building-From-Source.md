@@ -29,10 +29,10 @@ This will download and use FFmpeg binaries that are GPL licensed.
 ## Client
 
  * [Android Studio](https://developer.android.com/studio)
- * NDK r22b/22.1.7171670 (later releases won't work)
+ * Latest NDK (currently 25.1.8937393)
  * Environment variable `JAVA_HOME` set to `C:\Program Files\Android\Android Studio\jre`
  * Environment variable `ANDROID_SDK_ROOT` set to `%LOCALAPPDATA%\Android\Sdk`
- * Environment variable `ANDROID_NDK_HOME` set to `%LOCALAPPDATA%\Android\Sdk\ndk\22.1.7171670`
+ * Environment variable `ANDROID_NDK_HOME` set to `%LOCALAPPDATA%\Android\Sdk\ndk\25.1.8937393`
 
 On the repository root execute:
 ```
