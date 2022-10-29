@@ -41,17 +41,6 @@ cargo xtask build-client --release
 ```
 ALVR client will be built into `build/alvr_client_<platform>/`.
 
-### Other client repositories (e.g. alvr-gearvr-go)
-
-Clone the repository recursively (using `--recurse-submodules`)
-
-```
-cd ALVR
-cargo xtask prepare-deps --platform android
-```
-
-Then build with Android Studio.
-
 # Linux
 **Note: Linux builds of ALVR are still experimental!**
 
