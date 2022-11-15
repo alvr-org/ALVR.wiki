@@ -89,17 +89,7 @@ You need [rustup](https://rustup.rs/) and the following platform specific depend
 
 * **Arch**
   ```bash
-  sudo pacman -Syu clang curl nasm pkgconf yasm vulkan-headers libva-mesa-driver
-  ```
-  You may also need to install the [ffmpeg-vulkan](https://aur.archlinux.org/packages/ffmpeg-vulkan/)<sup>AUR</sup> package.
-  ```bash
-  # This may be done with an AUR Helper...
-  yay -S ffmpeg-vulkan
-  paru -S ffmpeg-vulkan
-  # ... or manually (requires the fakeroot package)
-  git clone https://aur.archlinux.org/ffmpeg-vulkan.git
-  cd ffmpeg-vulkan
-  makepkg -si
+  sudo pacman -Syu clang curl nasm pkgconf yasm vulkan-headers libva-mesa-driver unzip
   ```
 
 * **Gentoo**
