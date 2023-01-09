@@ -83,10 +83,8 @@ If you do not install the correct version of FFmpeg systemwide, a common problem
 
 ## Audio Setup
 
-* For PipeWire, install `pipewire-alsa` and `pipewire-pulse`
-* `pavucontrol` and `pactl`
-
-Note: PipeWire's PulseAudio emulation is only used to make use of PulseAudio tools.
+* If you are on PipeWire, install `pipewire-alsa` and `pipewire-pulse`
+* `pavucontrol` and `pactl` (PulseAudio tools used as an example)
 
 ### Game Audio
 
