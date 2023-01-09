@@ -96,7 +96,7 @@ If you do not install the correct version of FFmpeg systemwide, a common problem
 
 ### Microphone
 
-* Run: `pactl load-module module-null-sink sink_name=VirtMain` (will have to be ran every time you restart/relog, on pipewirecan ve dine in configuration file)
+* Run: `pactl load-module module-null-sink sink_name=VirtMain` (will have to be ran every time you restart/relog, on pipewire can ne done in configuration file)
 * Enable microphone streaming in ALVR dashboard.
 * Connect with headset and wait until streaming starts.
 * In `pavucontrol` set ALVR Playback to "VirtMain"
