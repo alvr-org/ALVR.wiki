@@ -83,7 +83,6 @@ If you do not install the correct version of FFmpeg systemwide, a common problem
 
 ## Audio Setup
 
-* Until next major release (`v19`), you must use the nightly version of ALVR.
 * For PipeWire, install `pipewire-alsa` and `pipewire-pulse`
 * `pavucontrol` and `pactl`
 
