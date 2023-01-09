@@ -1,6 +1,6 @@
 **Start here**
 
-* [Installation](https://github.com/alvr-org/ALVR/wiki/Installation)
+* [Basic-installation](https://github.com/alvr-org/ALVR/wiki/Basic-installation)
 
 * [Settings guide](https://github.com/alvr-org/ALVR/wiki/Settings-guide)
 
