@@ -41,6 +41,17 @@ cargo xtask build-client --release
 ```
 ALVR client will be built into `build/alvr_client_<platform>/`.
 
+### `openxr-client` branch
+
+To compile and run:
+
+```bash
+cd alvr/client_openxr
+cargo apk run
+```
+
+You need the headset to be connected via USB and with the screen on to successfully launch the debugger and logcat.
+
 # Linux
 **Note: Linux builds of ALVR are still experimental!**
 
