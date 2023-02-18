@@ -1,3 +1,4 @@
+
 ## Hardware Requirements
 
 * [ ] Intel Core i5-4590/AMD FX 8350 equivalent or better
@@ -17,7 +18,7 @@
 * [ ] I have the latest Windows 10 updates
 * [ ] I have a recent version of SteamVR
 
-## Troubleshooting
+## Issues-running-and-connecting-to-ALVR
 * [ ] The firewall settings where successfully applied with the setup of ALVR
 * [ ] I did not change the network settings since the installation of ALVR (Private/Public/Work)
 * [ ] I did not move the installation folder of ALVR since the setup
