@@ -26,11 +26,11 @@
 
 ***
 
-**Troubleshooting**
+**Issues-running-and-connecting-to-ALVR**
 
-* [Issues running and connecting to ALVR](https://github.com/alvr-org/ALVR/wiki/Troubleshooting)
+* [Issues running and connecting to ALVR](https://github.com/alvr-org/ALVR/wiki/Issues-running-and-connecting-to-ALVR)
 
-* [ALVR Checklist before posting a new Issue](https://github.com/alvr-org/ALVR/wiki/ALVR-Checklist)
+* [ALVR Checklist before posting a new Issue](https://github.com/alvr-org/ALVR/wiki/ALVR-Checklist-before-posting-a-new-Issue)
 
 * [Controller latency](https://github.com/alvr-org/ALVR/wiki/Controller-latency)
 
@@ -48,4 +48,4 @@
 
 * [Linux support](https://github.com/alvr-org/ALVR/wiki/Linux-Support-development-progress)
 
-* [Real time video upscaling experiments](https://github.com/alvr-org/ALVR/wiki/Why?)
+* [Real time video upscaling experiments](https://github.com/alvr-org/ALVR/wiki/Real-time-video-upscaling-experiments)
