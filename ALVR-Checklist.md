@@ -18,7 +18,7 @@
 * [ ] I have the latest Windows 10 updates
 * [ ] I have a recent version of SteamVR
 
-## Issues-running-and-connecting-to-ALVR
+## Troubleshooting
 * [ ] The firewall settings where successfully applied with the setup of ALVR
 * [ ] I did not change the network settings since the installation of ALVR (Private/Public/Work)
 * [ ] I did not move the installation folder of ALVR since the setup

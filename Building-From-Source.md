@@ -171,7 +171,7 @@ cargo apk run
 
 You need the headset to be connected via USB and with the screen on to successfully launch the debugger and logcat.
 
-# Issues-running-and-connecting-to-ALVR (Linux)
+# Troubleshooting (Linux)
 
 On some distributions, Steam Native runs ALVR a little better. To get Steam Native on Ubuntu run it with:
 
