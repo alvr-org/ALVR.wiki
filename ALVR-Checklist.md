@@ -23,7 +23,7 @@
 ## visionOS (Beta)-specific Settings
 
 * [ ] I have turned off AirDrop in System Settings > General > AirDrop
-* [ ] I have turned off AirDrop in System Settings > General > AirDrop
+* [ ] I have turned off Handoff in System Settings > General > Handoff
 * [ ] I do not have any large downloads happening in the background, such as app or OS updates
 * [ ] (Optional) I have changed my router to use channel 149
 
