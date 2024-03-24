@@ -20,13 +20,6 @@
 * [ ] I have the latest Windows 10 updates
 * [ ] I have a recent version of SteamVR
 
-## visionOS (Beta)-specific Settings
-
-* [ ] I have turned off AirDrop in System Settings > General > AirDrop
-* [ ] I have turned off Handoff in System Settings > General > Handoff
-* [ ] I do not have any large downloads happening in the background, such as app or OS updates
-* [ ] (Optional) I have changed my router to use channel 149
-
 ## Troubleshooting
 
 * [ ] The firewall settings where successfully applied with the setup of ALVR
