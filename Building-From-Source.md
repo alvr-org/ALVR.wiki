@@ -21,6 +21,7 @@ If you are on Linux, install these additional packages:
   ```
   
   * The [`alvr-git`](https://aur.archlinux.org/packages/alvr-git) [AUR package](https://wiki.archlinux.org/title/Arch_User_Repository) may also be used to do this automatically.
+  * You may need to add `export PATH=$PATH:/opt/cuda/bin` to your `~/.bashrc` file to get `nvcc` to detect correctly.
 
 * **Gentoo**
   
