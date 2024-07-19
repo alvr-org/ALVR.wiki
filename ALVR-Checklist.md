@@ -1,4 +1,3 @@
-
 ## Hardware Requirements
 
 * [ ] Intel Core i5-4590/AMD FX 8350 equivalent or better

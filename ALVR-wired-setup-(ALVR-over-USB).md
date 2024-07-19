@@ -1,4 +1,3 @@
-
 ## ALVR Streamer (PC) Configuration
 
 * **Switch the connection streaming protocol to TCP** in Settings > Connection.

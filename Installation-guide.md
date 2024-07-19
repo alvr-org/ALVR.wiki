@@ -1,4 +1,3 @@
-
 ## Launcher (BETA)
 
 Launcher will allow you to manage old, current and new installations of ALVR streamer and allow to automatically install and upgrade to specific ALVR app version on headset
@@ -64,9 +63,9 @@ Since nightly releases can be unstable, always use matching versions for PC and 
 * Install SteamVR, **launch it once** then close it.
 * Run `alvr_dashboard` or ALVR from your DE's application launcher.
 
-### Installing-ALVR-and-using-SteamVR-on-Linux-through-Flatpak
+### Flatpak
 
-For Installing-ALVR-and-using-SteamVR-on-Linux-through-Flatpak users, refer to the instructions [here](https://github.com/alvr-org/ALVR/wiki/Installing-ALVR-and-using-SteamVR-on-Linux-through-Flatpak)
+For Flatpak users, refer to the instructions [here](https://github.com/alvr-org/ALVR/wiki/Flatpak)
 
 ## Advanced usage
 
