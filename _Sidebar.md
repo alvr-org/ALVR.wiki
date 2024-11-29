@@ -22,11 +22,11 @@
 
 ***
 
-#### Troubleshooting
+#### If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.
 
-* [Troubleshooting](https://github.com/alvr-org/ALVR/wiki/Troubleshooting)
+* [If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.](https://github.com/alvr-org/ALVR/wiki/If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.)
 
-* [Linux Troubleshooting](https://github.com/alvr-org/ALVR/wiki/Linux-Troubleshooting)
+* [Linux If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.](https://github.com/alvr-org/ALVR/wiki/Linux-If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.)
 
 * [ALVR Checklist before posting a new Issue](https://github.com/alvr-org/ALVR/wiki/ALVR-Checklist)
 

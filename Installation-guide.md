@@ -18,7 +18,7 @@ Launcher will allow you to manage old, current and new installations of ALVR str
 * Launch ALVR app on your headset. While the headset screen is on, click `Trust` next to the device entry (in the ALVR streamer app on PC, in the `Devices` tab) to start streaming.
 * You can change settings on the PC in the `Settings` tab. Most of the settings require to restart SteamVR to be applied. Use the apposite button on the bottom right corner.
 
-For any problem visit the [Troubleshooting page](https://github.com/alvr-org/ALVR/wiki/Troubleshooting).
+For any problem visit the [If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page. page](https://github.com/alvr-org/ALVR/wiki/If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.).
 
 ### Windows microphone streaming
 

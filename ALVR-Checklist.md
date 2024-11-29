@@ -19,7 +19,7 @@
 * [ ] I have the latest Windows 10 updates
 * [ ] I have a recent version of SteamVR
 
-## Troubleshooting
+## If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.
 
 * [ ] The firewall settings where successfully applied with the setup of ALVR
 * [ ] I did not change the network settings since the installation of ALVR (Private/Public/Work)
