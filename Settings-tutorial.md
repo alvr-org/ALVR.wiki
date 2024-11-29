@@ -61,5 +61,5 @@ By that point, your latency graph and your playback should be smooth and consist
 * Try increasing foveation settings (allowing the encoder to use more bits for the center of the image).
 
 See also the
-[If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.](https://github.com/alvr-org/ALVR/wiki/If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.#common-performance-related-problems)
+[Troubleshooting](https://github.com/alvr-org/ALVR/wiki/Troubleshooting#common-performance-related-problems)
 page for more help.

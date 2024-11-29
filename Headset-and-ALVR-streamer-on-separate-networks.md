@@ -60,7 +60,7 @@ Next, we'll need to add the Quest to the ALVR dashboard. On your headset, launch
 
 At this point, you should be ready to go. Have fun in VR!
 
-### If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.
+### Troubleshooting
 
 * If you can't get your Quest to connect to ALVR, and are stuck on the "Trust" screen, try to ping your Quest's managed IP address (the one we got earlier). If it says "no route to host" or something similar, your Quest can't see your PC. Try running through the steps above to make sure you didn't miss anything.
 
@@ -107,7 +107,7 @@ We're going to use n2n v3, and set the port of _supernode_ to `1234` as the exam
 * Open ALVR dashboard on your PC, click "Add device manually" button, put the hostname you just recorded, and set IP address to `192.168.100.2` which is assigned to Quest just now.
 * Once it's done, you're all set.
 
-### If-youre-looking-for-Linux-troubleshooting-please-check-here(httpsgithub.comalvr-orgALVRwikiLinux-Troubleshooting)-first-and-only-then-this-page.
+### Troubleshooting
 
 * Make sure you can access to the supernode, your supernode should be run on a server with public IP, and you can ping it on your PC.
 * If your Quest cannot connect to ALVR dashboard, ping the IP you assigned to Quest in hin2n. If it fails, try redoing the setup steps.
