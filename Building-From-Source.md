@@ -158,6 +158,7 @@ For the app you need install:
 
 * [Android Studio](https://developer.android.com/studio) or the [sdkmanager](https://developer.android.com/studio/command-line/sdkmanager)
 * Android SDK Platform-Tools 29 (Android 10)
+* Android SDK Platform-Tools 32 (Android 12L)
 * Latest Android NDK (currently v25.1.8937393)
 
 On Linux, the specific package names for the android tools can differ from distro to distro, see up on the wiki for more information:
