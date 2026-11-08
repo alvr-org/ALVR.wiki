@@ -49,7 +49,7 @@ settings.
 
 By that point, your latency graph and your playback should be smooth and consistent. Enjoy!
 
-![optimal latency graph](https://github.com/alvr-org/ALVR/blob/master/wiki/images/latency-graphs/optimal.png)
+![optimal latency graph](https://github.com/alvr-org/ALVR/blob/main/wiki/images/latency-graphs/optimal.png)
 
 ## Still not satisfied with image quality?
 

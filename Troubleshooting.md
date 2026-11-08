@@ -62,7 +62,7 @@ If you have a compatible GPU, you're most likely seeing a different error after 
 Failed to start audio capture
 ---
 
-![Failed to start audio capture](https://github.com/alvr-org/ALVR/blob/master/wiki/images/ALVR-audio-crash.png)
+![Failed to start audio capture](https://github.com/alvr-org/ALVR/blob/main/wiki/images/ALVR-audio-crash.png)
 
 This error can show up when connecting your headset, when SteamVR gets started. Make sure the audio device you have selected in ALVR settings isn't disabled, it should be the device you usually use for games (speakers/headphones). ALVR does not create its own audio device.
 
@@ -81,7 +81,7 @@ This issue can have multiple causes. It is likely that the issue is with the PC 
 ALVR device list is empty
 ---
 
-![Empty ALVR device list](https://github.com/alvr-org/ALVR/blob/master/wiki/images/ALVRexe-no-devices.png)
+![Empty ALVR device list](https://github.com/alvr-org/ALVR/blob/main/wiki/images/ALVRexe-no-devices.png)
 
 Check that the PC app and the headset app run on the latest version of ALVR. If your version is v2.3.1 or v2.4.0-alpha5 then you downloaded ALVR from the wrong link. The correct link is <https://github.com/alvr-org/ALVR>.
 
@@ -100,7 +100,7 @@ In the Devices tab press `Add device manually`. Fill in the fields with a name f
 SteamVR says "headset not detected"
 ---
 
-![SteamVR headset not detected](https://github.com/alvr-org/ALVR/blob/master/wiki/images/SteamVR-headset-not-detected.png)
+![SteamVR headset not detected](https://github.com/alvr-org/ALVR/blob/main/wiki/images/SteamVR-headset-not-detected.png)
 
 This message means that the ALVR SteamVR driver isn't loading properly when SteamVR starts.
 
@@ -108,7 +108,7 @@ On linux double-check if you have software and hardware encoders installed, with
 
 Check that SteamVR isn't blocking ALVR (see SteamVR settings, enable advanced settings and check `Startup / Shutdown -> Manage Add-ons`).
 
-![SteamVR add-ons](https://github.com/alvr-org/ALVR/blob/master/wiki/images/SteamVR-add-ons.png)
+![SteamVR add-ons](https://github.com/alvr-org/ALVR/blob/main/wiki/images/SteamVR-add-ons.png)
 
 If you're still getting this message (or otherwise not getting a headset icon in the SteamVR window), a SteamVR log (vrserver.txt) will have some information on why the driver isn't loading. You can find it where you installed Steam, in `Steam\logs\vrserver.txt`.
 
@@ -125,7 +125,7 @@ If you have trouble looking through the logs, none of the tips work, or don't ap
 ALVR sees the headset, SteamVR shows headset icon
 ---
 
-![SteamVR waiting...](https://github.com/alvr-org/ALVR/blob/master/wiki/images/SteamVR-waiting.png)
+![SteamVR waiting...](https://github.com/alvr-org/ALVR/blob/main/wiki/images/SteamVR-waiting.png)
 
 This is a situation where you have ALVR open on both headset and PC, you can see the headset in the device list and trust it. ALVR then starts SteamVR automatically when you try connecting and SteamVR shows an icon for the headset (and controllers).
 
@@ -137,7 +137,7 @@ You can try restarting ALVR on both the headset and the PC. On the headset, when
 
 ### Overloaded encoder
 
-![latency graph of overloaded encoder](https://github.com/alvr-org/ALVR/blob/master/wiki/images/latency-graphs/overloaded-encoder.png)
+![latency graph of overloaded encoder](https://github.com/alvr-org/ALVR/blob/main/wiki/images/latency-graphs/overloaded-encoder.png)
 
 Symptoms: stuttery playback on the headset, streamer FPS is stable but below the target refresh rate.
 
@@ -145,7 +145,7 @@ Solution: increase foveation settings or decrease refresh rate.
 
 ### Overloaded decoder
 
-![latency graph of overloaded decoder](https://github.com/alvr-org/ALVR/blob/master/wiki/images/latency-graphs/overloaded-decoder.png)
+![latency graph of overloaded decoder](https://github.com/alvr-org/ALVR/blob/main/wiki/images/latency-graphs/overloaded-decoder.png)
 
 Symptoms: laggy/frozen controllers, erroneous head tracking, image flipped upside-down, blinking solid colour.
 
@@ -153,7 +153,7 @@ Solution: reduce bitrate.
 
 ### Overloaded network
 
-![latency graph of overloaded network](https://github.com/alvr-org/ALVR/blob/master/wiki/images/latency-graphs/overloaded-network.png)
+![latency graph of overloaded network](https://github.com/alvr-org/ALVR/blob/main/wiki/images/latency-graphs/overloaded-network.png)
 
 Symptoms: stream freezes, image is glitchy.
 
@@ -161,7 +161,7 @@ Solution: check that HMD is using 5G frequency and that no other device is conne
 
 ### Overloaded streamer
 
-![latency graph of overloaded streamer](https://github.com/alvr-org/ALVR/blob/master/wiki/images/latency-graphs/overloaded-streamer.png)
+![latency graph of overloaded streamer](https://github.com/alvr-org/ALVR/blob/main/wiki/images/latency-graphs/overloaded-streamer.png)
 
 Symptoms: stuttery playback on the headset, streamer FPS dips or fluctuates below the target refresh rate.
 
@@ -174,7 +174,7 @@ Solution:
 
 ### Micro-stuttering
 
-![latency graph of headset stuttering](https://github.com/alvr-org/ALVR/blob/master/wiki/images/latency-graphs/not-enough-buffering.png)
+![latency graph of headset stuttering](https://github.com/alvr-org/ALVR/blob/main/wiki/images/latency-graphs/not-enough-buffering.png)
 
 Symptoms: image is not always smooth especially in high motion or fast scenes.
 
